@@ -1,0 +1,172 @@
+{
+  "idiomas": {
+    "pt": {
+      "label": "PT",
+      "elenco": [
+        {
+          "nome": "Ricardo Vasconcelos",
+          "personagem": "William Afton",
+          "avatar": "../../../images/cast/radiovitrolaonline.jpg",
+          "link": "https://www.youtube.com/@radiovitrolaonline"
+        },
+        {
+          "nome": "PixelPietro",
+          "personagem": "Henry Emily, Freddy & Funtime Freddy",
+          "avatar": "../../../images/cast/pixelpietro.jpg",
+          "link": "https://www.youtube.com/@PixelPietro"
+        },
+        {
+          "nome": "Sr Dio",
+          "personagem": "Michael Afton",
+          "avatar": "../../../images/cast/sr_dio.jpg",
+          "link": "https://www.youtube.com/@BonkShow"
+        },
+        {
+          "nome": "Sopinha",
+          "personagem": "Elizabeth Afton",
+          "avatar": "../../../images/cast/sopinhaletters.jpg",
+          "link": "https://www.youtube.com/@SopinhaLetters"
+        },
+        {
+          "nome": "Dippertale :D",
+          "personagem": "Evan Afton",
+          "avatar": "../../../images/cast/dippertale.jpg",
+          "link": "https://www.youtube.com/@Dippertale"
+        },
+        {
+          "nome": "Feh",
+          "personagem": "Charlotte Emily & Bon-Bon",
+          "avatar": "../../../images/cast/fehdubs.jpg",
+          "link": "https://www.youtube.com/@FehDubs"
+        },
+        {
+          "nome": "VIRALQUEST VQ",
+          "personagem": "Narrador",
+          "avatar": "../../../images/cast/viralquestvq.jpg",
+          "link": "https://www.youtube.com/@VIRALQUESTVQ"
+        },
+        {
+          "nome": "2.Zé",
+          "personagem": "Phone Guy",
+          "avatar": "../../../images/cast/2pontoze.jpg",
+          "link": "https://www.youtube.com/@2pontoze"
+        },
+        {
+          "nome": "Emma Dubs",
+          "personagem": "Susie & Garota do Plushtrap",
+          "avatar": "../../../images/cast/emmadubsoficial.jpg",
+          "link": "https://www.youtube.com/@EmmaDubsoficial"
+        },
+        {
+          "nome": "Yuh Das Dublagens",
+          "personagem": "Cassidy",
+          "avatar": "../../../images/cast/yuhdasdublagens.jpg",
+          "link": "https://www.youtube.com/@yuhdasdublagens"
+        },
+        {
+          "nome": "Caio Nogaroto",
+          "personagem": "Clay Burke",
+          "avatar": "../../../images/cast/caionogaroto.jpg",
+          "link": "https://www.youtube.com/@CaioNogaroto"
+        },
+        {
+          "nome": "Iron Master",
+          "personagem": "Larson",
+          "avatar": "../../../images/cast/ironmasterprod.jpg",
+          "link": "https://www.youtube.com/@ironmasterprod"
+        },
+        {
+          "nome": "Seal",
+          "personagem": "Bonnie",
+          "avatar": "../../../images/cast/seal.jpg",
+          "link": "https://www.instagram.com/sealmp4_/"
+        },
+        {
+          "nome": "D.Y.A",
+          "personagem": "Chica",
+          "avatar": "../../../images/cast/dyaoficial_.jpg",
+          "link": "https://www.youtube.com/@dyaoficial."
+        },
+        {
+          "nome": "Core",
+          "personagem": "Anunciante",
+          "avatar": "../../../images/cast/coredasantigas.jpg",
+          "link": "https://www.youtube.com/@coredasantigas"
+        },
+        {
+          "nome": "Terrorizando",
+          "personagem": "Membro do Conselho",
+          "avatar": "../../../images/cast/terrorizando.jpg",
+          "link": "https://www.youtube.com/@terrorizando"
+        },
+        {
+          "nome": "Professor Noslen",
+          "personagem": "Professor da Creche",
+          "avatar": "../../../images/cast/professornoslen.jpg",
+          "link": "https://www.youtube.com/@professornoslen"
+        },
+        {
+          "nome": "Akira",
+          "personagem": "Secretário & Valentão (Máscara do Bonnie)",
+          "avatar": "../../../images/cast/akirazg.jpg",
+          "link": "https://www.youtube.com/@akirazg"
+        },
+        {
+          "nome": "Elis Lessa",
+          "personagem": "Patricia",
+          "avatar": "../../../images/cast/elis_lessa.jpg",
+          "link": "https://www.instagram.com/eliss.lessa/"
+        },
+        {
+          "nome": "Papyrus Da Batata",
+          "personagem": "Entrevistador",
+          "avatar": "../../../images/cast/papyrusdabatata.jpg",
+          "link": "https://www.youtube.com/@PapyrusDaBatata"
+        },
+        {
+          "nome": "MrL3O",
+          "personagem": "Valentão (Máscara do Freddy)",
+          "avatar": "../../../images/cast/mrl3o.jpg",
+          "link": "https://www.youtube.com/@MrL3O"
+        },
+        {
+          "nome": "Sr. Noir",
+          "personagem": "Valentão 1",
+          "avatar": "../../../images/cast/sr_noir.jpg",
+          "link": "https://www.youtube.com/@Sr_Noir"
+        },
+        {
+          "nome": "Tiw ⋆ Cozmo",
+          "personagem": "Valentão 2",
+          "avatar": "../../../images/cast/tiwcozmo.jpg",
+          "link": "https://www.youtube.com/@TiwCozmo"
+        },
+        {
+          "nome": "BonnieDubsStudio",
+          "personagem": "Valentão 3",
+          "avatar": "../../../images/cast/bonniedubsstudio.jpg",
+          "link": "https://www.youtube.com/@BonnieDubsStudio"
+        },
+        {
+          "nome": "ChisaneBunny",
+          "personagem": "Garota de Vestido Laranja",
+          "avatar": "../../../images/cast/chisanebunny.jpg",
+          "link": "https://www.youtube.com/@chisanebunny"
+        },
+        {
+          "nome": "Karine Salman",
+          "personagem": "Garota dos Brinquedos",
+          "avatar": "../../../images/cast/karine_salman.jpg",
+          "link": "https://www.instagram.com/karinesalman/"
+        },
+        {
+          "nome": "Vicgamer 22",
+          "personagem": "Garoto do Balão Rosa",
+          "avatar": "../../../images/cast/vicgamer_22.jpg",
+          "link": "https://www.youtube.com/@vicgamer_22"
+        }
+      ],
+      "producao": []
+    }
+  }
+}

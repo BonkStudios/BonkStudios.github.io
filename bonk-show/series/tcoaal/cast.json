@@ -10,21 +10,57 @@
           "link": ""
         },
         {
+          "nome": "Rafael Cappelli",
+          "personagem": "Andy",
+          "avatar": "../../../images/cast/rafael_cappelli.jpg",
+          "link": ""
+        },
+        {
           "nome": "Mih Domínguez",
           "personagem": "Leyley",
-          "avatar": "",
-          "link": ""
+          "avatar": "../../../images/cast/mih_dominguez.jpg",
+          "link": "https://www.youtube.com/@yuhdubs2"
         },
         {
           "nome": "Rapha Rocha",
           "personagem": "Ashley Graves",
-          "avatar": "",
+          "avatar": "../../../images/cast/rapha_rocha.jpg",
           "link": ""
         },
         {
-          "nome": "Purple Moon",
+          "nome": "Purple Moony",
           "personagem": "Nina Mason",
-          "avatar": "",
+          "avatar": "../../../images/cast/purple_moony.jpg",
+          "link": "https://www.youtube.com/@itspurplemoony"
+        },
+        {
+          "nome": "Everin",
+          "personagem": "Julia",
+          "avatar": "../../../images/cast/everin.jpg",
+          "link": "https://www.youtube.com/@EverinMusic"
+        },
+        {
+          "nome": "Samia",
+          "personagem": "Jane",
+          "avatar": "../../../images/cast/samia.jpg",
+          "link": ""
+        },
+        {
+          "nome": "Mariana Torres",
+          "personagem": "Renee Graves",
+          "avatar": "../../../images/cast/mariana_torres.jpg",
+          "link": ""
+        },
+        {
+          "nome": "Diego Cruz",
+          "personagem": "Douglas Graves",
+          "avatar": "../../../images/cast/diego_cruz.jpg",
+          "link": ""
+        },
+        {
+          "nome": "Francisco Junior",
+          "personagem": "Lorde Desconhecido",
+          "avatar": "../../../images/cast/francisco_junior.jpg",
           "link": ""
         }
       ],
