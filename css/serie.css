@@ -505,6 +505,37 @@ a.cast-card:focus-visible {
 }
 
 @media (max-width: 700px) {
+  .serie-hero {
+    min-height: auto;
+    max-height: none;
+    padding: 36px 20px 40px;
+    align-items: flex-start;
+  }
+
+  .serie-meta {
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    font-size: 0.85em;
+  }
+
+  .serie-hero-content h1 {
+    font-size: 1.9rem;
+  }
+
+  .serie-sinopse {
+    font-size: 0.95em;
+  }
+
+  .serie-actions .btn-primary,
+  .serie-actions .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .serie-section {
+    padding: 28px 20px;
+  }
+
   .episode-row { flex-direction: column; }
   .episode-thumb { flex: auto; width: 100%; }
 }

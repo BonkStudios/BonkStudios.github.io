@@ -329,9 +329,50 @@
   .bento-hero {
     grid-template-columns: 1fr;
     height: auto;
+    min-height: auto;
+    max-height: none;
+    padding: 15px;
+    gap: 12px;
   }
-  .bento-main { aspect-ratio: 16/9; }
-  .bento-item { aspect-ratio: 16/9; }
+
+  .bento-side {
+    grid-template-rows: auto;
+    gap: 12px;
+  }
+
+  .bento-main,
+  .bento-item {
+    aspect-ratio: auto;
+    min-height: 210px;
+    padding: 54px 18px 18px; /* Reserva espaço no topo para a .tag */
+  }
+
+  .tag {
+    top: 14px;
+    left: 14px;
+    padding: 4px 10px;
+    font-size: 0.7em;
+  }
+
+  .bento-main h1 {
+    font-size: 1.85em;
+    line-height: 1.1;
+  }
+
+  .bento-main h2 {
+    font-size: 1.05em;
+    margin-bottom: 12px;
+  }
+
+  .bento-item h3 {
+    font-size: 1.05em;
+    line-height: 1.25;
+  }
+
+  .btn-assistir {
+    padding: 9px 20px;
+    font-size: 0.95em;
+  }
 }
 
 /* =========================================
