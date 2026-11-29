@@ -1,0 +1,52 @@
+name: Deploy Bonk Studios
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Injetar versão automática nos ficheiros CSS e JS
+        env:
+          COMMIT_SHA: ${{ github.sha }}
+        run: |
+          python3 - << 'EOF'
+          import os, re
+          from pathlib import Path
+
+          ver = os.environ["COMMIT_SHA"][:8]
+          pattern = re.compile(r'(href|src)=(["\'])(?!https?://)([^"\']+\.(?:css|js))(\?v=[^"\']*)?\2')
+
+          for html_file in Path(".").rglob("*.html"):
+              texto = html_file.read_text(encoding="utf-8")
+              novo = pattern.sub(rf'\1=\2\3?v={ver}\2', texto)
+              if novo != texto:
+                  html_file.write_text(novo, encoding="utf-8")
+          EOF
+
+      - name: Preparar ficheiros para o GitHub Pages
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Publicar no GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,3 +1,18 @@
+// Remove /index.html da barra de endereços sem recarregar a página
+if (location.protocol !== 'file:' && location.pathname.endsWith('/index.html')) {
+  const cleanUrl = location.pathname.replace(/index\.html$/, '') + location.search + location.hash;
+  history.replaceState(null, '', cleanUrl);
+}
+
+// Impede que links com href="#" adicionem "#" ao URL e sobe suavemente ao topo
+document.querySelectorAll('a[href="#"]').forEach(link => {
+  if (link.textContent.trim().toLowerCase() === 'procurar') return;
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+
 // Menu Mobile (funciona em todas as páginas)
 const hamburger = document.querySelector('.hamburger');
 const navLinks = document.querySelector('.nav-links');
