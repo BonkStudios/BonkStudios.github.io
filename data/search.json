@@ -1,0 +1,954 @@
+[
+  {
+    "tipo": "serie",
+    "titulo": "Five Nights at Freddy's: A Série",
+    "subtitulo": "Bonk Show • 16+ • Animação • Terror • Mistério • 6 Episódios (Em Produção)",
+    "tags": "fnaf Após tragédias devastadoras despedaçarem a família Afton, Michael, o filho sobrevivente, embarca na missão de deter os planos malignos de seu pai, William Afton — uma encarnação do mal que, de alguma forma, sempre volta. Uma jornada arrepiante onde a linha entre o passado e o presente se desvanece e os horrores da Freddy Fazbear's Pizza ganham vida.",
+    "thumb": "images/thumbs/fnaf_thumb.png",
+    "url": "bonk-show/series/fnaf/index.html"
+  },
+  {
+    "tipo": "serie",
+    "titulo": "The Coffin of Andy and Leyley: A Série",
+    "subtitulo": "Bonk Show • 16+ • Animação • Suspense • 6 Episódios (Em Produção)",
+    "tags": "tcoaal A história acompanha Andy, um jovem assombrado por um passado sombrio, e Leyley, a sua irmã profundamente obcecada por ele. Unidos pelo sangue e por segredos perturbadores, os dois embarcam numa jornada macabra que expõe os limites da sanidade, da codependência e da culpa.",
+    "thumb": "images/banners/placeholder_tcoaal_banner.png",
+    "url": "bonk-show/series/tcoaal/index.html"
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "THE COFFIN OF ANDY AND LEYLEY: A SÉRIE | PRIMEIROS MINUTOS",
+    "subtitulo": "2026 • Parte 1 em 2027.",
+    "tags": "THE COFFIN OF ANDY AND LEYLEY: A SÉRIE | PRIMEIROS MINUTOS Parte 1 em 2027. trailer 2026-10-31",
+    "thumb": "https://img.youtube.com/vi/ASkVFPwal3g/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ASkVFPwal3g",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "HAZBIN STORIES: ALASTOR | TEASER REVELAÇÃO",
+    "subtitulo": "2026 • Episódio piloto em 2027.",
+    "tags": "HAZBIN STORIES: ALASTOR | TEASER REVELAÇÃO Episódio piloto em 2027. trailer 2026-10-31",
+    "thumb": "https://img.youtube.com/vi/dfQMw7jzWmQ/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=dfQMw7jzWmQ",
+    "externo": true
+  },
+  {
+    "tipo": "live",
+    "membros": false,
+    "titulo": "BONK EXPO LIVE 2026 (HALLOWEEN)",
+    "subtitulo": "2026 • Primeira Bonk Expo! Live especial de Halloween.",
+    "tags": "BONK EXPO LIVE 2026 (HALLOWEEN) Primeira Bonk Expo! Live especial de Halloween. live 2026-10-31",
+    "thumb": "https://img.youtube.com/vi/6atkgrx3oFQ/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=6atkgrx3oFQ",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "WILLIAM AFTON APARECEU NA SÉRIE ANIMADA DE FNAF!",
+    "subtitulo": "2026",
+    "tags": "WILLIAM AFTON APARECEU NA SÉRIE ANIMADA DE FNAF! #fivenightatfreddys #fnaf #williamafton Confira o episódio completo em nosso canal! short 2026-07-31",
+    "thumb": "https://img.youtube.com/vi/ryVidsiuiCQ/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/ryVidsiuiCQ",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "O CORE APARECEU NA SERIE ANIMADA DE FNAF!",
+    "subtitulo": "2026",
+    "tags": "O CORE APARECEU NA SERIE ANIMADA DE FNAF! #fivenightatfreddys #fnaf #williamafton #freddyfazbear Confira o episódio completo em nosso canal! short 2026-07-28",
+    "thumb": "https://img.youtube.com/vi/Jp7wA0vIJPc/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/Jp7wA0vIJPc",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "Trailer oficial - William Afton - O Monstro no Espelho | Fretron & BLK",
+    "subtitulo": "2026 • Disponível amanhã às 17 Horas no canal @BonkMusic_!",
+    "tags": "Trailer oficial - William Afton - O Monstro no Espelho | Fretron & BLK Disponível amanhã às 17 Horas no canal @BonkMusic_! short 2026-07-17",
+    "thumb": "https://img.youtube.com/vi/iKIDX0HwWRM/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/iKIDX0HwWRM",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "A M0RT3 DE EVAN AFTON!",
+    "subtitulo": "2026",
+    "tags": "A M0RT3 DE EVAN AFTON! #fivenightatfreddys #fnaf #williamafton #familiaafton Confira o episódio completo em nosso canal! short 2026-04-20",
+    "thumb": "https://img.youtube.com/vi/cek4pGoW6dc/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/cek4pGoW6dc",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "A MORDIDA DE 83!",
+    "subtitulo": "2026",
+    "tags": "A MORDIDA DE 83! #fivenightatfreddys #fnaf #williamafton #familiaafton Confira o episódio completo em nosso canal! short 2026-04-18",
+    "thumb": "https://img.youtube.com/vi/ZEqowHI-4bQ/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/ZEqowHI-4bQ",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "OS PESADELOS DA CRIANÇA CHORONA PARTE 2!",
+    "subtitulo": "2026",
+    "tags": "OS PESADELOS DA CRIANÇA CHORONA PARTE 2!  #fivenightatfreddys #fnaf #williamafton  #familiaafton Confira o episódio completo em nosso canal! short 2026-04-06",
+    "thumb": "https://img.youtube.com/vi/nJeVK2e14uw/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/nJeVK2e14uw",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "OS PESADELOS DA CRIANÇA CHORONA!",
+    "subtitulo": "2026",
+    "tags": "OS PESADELOS DA CRIANÇA CHORONA!  #fivenightatfreddys #fnaf #williamafton  #familiaafton Confira o episódio completo em nosso canal! short 2026-04-03",
+    "thumb": "https://img.youtube.com/vi/kI4IwHEl7HU/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/kI4IwHEl7HU",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "WILLIAM AFTON CONVERSA COM EVAN",
+    "subtitulo": "2026",
+    "tags": "WILLIAM AFTON CONVERSA COM EVAN #fivenightatfreddys #fnaf #williamafton  #familiaafton Confira o episódio completo em nosso canal! short 2026-03-27",
+    "thumb": "https://img.youtube.com/vi/iC7I5ttEmnY/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/iC7I5ttEmnY",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "A ORIGEM DA PUPPET!",
+    "subtitulo": "2026",
+    "tags": "A ORIGEM DA PUPPET! #fivenightatfreddys #fnaf #puppet #charlotteemily Confira o episódio completo em nosso canal! short 2026-03-23",
+    "thumb": "https://img.youtube.com/vi/tCZglICOJ04/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/tCZglICOJ04",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "CHARLOTTE CONHECE A PUPPET!",
+    "subtitulo": "2026",
+    "tags": "CHARLOTTE CONHECE A PUPPET! #fivenightatfreddys #fnaf #puppet #charlotteemily Confira o episódio completo em nosso canal! short 2026-03-21",
+    "thumb": "https://img.youtube.com/vi/xAOWqm7e6fs/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/xAOWqm7e6fs",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "O DESABAFO DE WILLIAM AFTON!",
+    "subtitulo": "2026",
+    "tags": "O DESABAFO DE WILLIAM AFTON! #fivenightatfreddys #fnaf #williamafton #michaelafton Confira o episódio completo em nosso canal! short 2026-03-10",
+    "thumb": "https://img.youtube.com/vi/wWH7oSTlJcY/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/wWH7oSTlJcY",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "WILLIAM AFTON E HENRY CRIANDO OS ANIMATRONICS!",
+    "subtitulo": "2026",
+    "tags": "WILLIAM AFTON E HENRY CRIANDO OS ANIMATRONICS! #fivenightatfreddys #fnaf #freddyfazbear Confira o episódio completo no nosso canal! short 2026-03-03",
+    "thumb": "https://img.youtube.com/vi/x10s4Q9fCRM/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/x10s4Q9fCRM",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "A VIDA PERFEITA DE HENRY E CHARLIE!",
+    "subtitulo": "2026",
+    "tags": "A VIDA PERFEITA DE HENRY E CHARLIE! #fivenightatfreddys #fnaf #freddyfazbear Confira o episódio completo no nosso canal! short 2026-02-24",
+    "thumb": "https://img.youtube.com/vi/A61uBCNosVk/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/A61uBCNosVk",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "WILLIAM AFTON B4TEU NO MICHAEL!",
+    "subtitulo": "2026",
+    "tags": "WILLIAM AFTON B4TEU NO MICHAEL! #fivenightatfreddys #fnaf #williamafton #michaelafton Confira o episódio completo em nosso canal! short 2026-02-20",
+    "thumb": "https://img.youtube.com/vi/f86jTPo9-AI/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/f86jTPo9-AI",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "ENTREVISTA COM WILLIAM AFTON E HENRY EMILY!",
+    "subtitulo": "2026",
+    "tags": "ENTREVISTA COM WILLIAM AFTON E HENRY EMILY! #fivenightatfreddys #fnaf #williamafton #freddyfazbear Confira o episódio completo em nosso canal! short 2026-02-18",
+    "thumb": "https://img.youtube.com/vi/vUg0D4BkU2M/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/vUg0D4BkU2M",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "COMO SERIA A VIDA DE ANDY SEM A LEYLEY?",
+    "subtitulo": "2026",
+    "tags": "COMO SERIA A VIDA DE ANDY SEM A LEYLEY? #tcoaal #leyley #thecoffinofandyandleyley Confira o episódio completo em nosso canal! short 2026-02-16",
+    "thumb": "https://img.youtube.com/vi/uJ745AfeleY/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/uJ745AfeleY",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "ANDY TRANCOU A GAROTA NA CAIXA!",
+    "subtitulo": "2026",
+    "tags": "ANDY TRANCOU A GAROTA NA CAIXA! #tcoaal #leyley #thecoffinofandyandleyley Confira o episódio completo em nosso canal! short 2026-02-13",
+    "thumb": "https://img.youtube.com/vi/C9JQKMe3Nbs/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/C9JQKMe3Nbs",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "ELE É MEU IRMÃO! MEU!",
+    "subtitulo": "2026",
+    "tags": "ELE É MEU IRMÃO! MEU! #tcoaal #leyley #thecoffinofandyandleyley Confira o episódio completo em nosso canal! short 2026-02-11",
+    "thumb": "https://img.youtube.com/vi/adUe0h_UN4c/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/adUe0h_UN4c",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "QUER FICAR SOZINHA COM ELE NO ESCURO?",
+    "subtitulo": "2026",
+    "tags": "QUER FICAR SOZINHA COM ELE NO ESCURO? #tcoaal #leyley #thecoffinofandyandleyley Confira o episódio completo em nosso canal! short 2026-02-09",
+    "thumb": "https://img.youtube.com/vi/k708yoLJr2U/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/k708yoLJr2U",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "QUER BRINCAR, ANDY?",
+    "subtitulo": "2026",
+    "tags": "QUER BRINCAR, ANDY? #tcoaal #leyley #thecoffinofandyandleyley Confira o episódio completo em nosso canal! short 2026-02-06",
+    "thumb": "https://img.youtube.com/vi/yMYgd4Cgb_o/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/yMYgd4Cgb_o",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "PROVA QUE GOSTA DE MIM, ANDY!",
+    "subtitulo": "2026",
+    "tags": "PROVA QUE GOSTA DE MIM, ANDY! #tcoaal #leyley #thecoffinofandyandleyley Confira o episódio completo em nosso canal! short 2026-02-04",
+    "thumb": "https://img.youtube.com/vi/dSm9KYBk87c/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/dSm9KYBk87c",
+    "externo": true
+  },
+  {
+    "tipo": "short",
+    "membros": false,
+    "titulo": "LEYLEY FICOU COM CIUMES!",
+    "subtitulo": "2026",
+    "tags": "LEYLEY FICOU COM CIUMES! #tcoaal #leyley #thecoffinofandyandleyley Confira o episódio completo em nosso canal! short 2026-02-01",
+    "thumb": "https://img.youtube.com/vi/P_w9qiBQPV4/hqdefault.jpg",
+    "url": "https://www.youtube.com/shorts/P_w9qiBQPV4",
+    "externo": true
+  },
+  {
+    "tipo": "episodio",
+    "membros": false,
+    "titulo": "FIVE NIGHTS AT FREDDY'S: A SÉRIE | EPISÓDIO 2 REMASTER (A OBRA PRIMA)",
+    "subtitulo": "2025 • Dois anos após os terríveis acontecimentos de 1983, as coisas parecem estar se acalmando na vida de William Afton, mas por quanto tempo ele conseguirá esconder sua verdadeira face?",
+    "tags": "FIVE NIGHTS AT FREDDY'S: A SÉRIE | EPISÓDIO 2 REMASTER (A OBRA PRIMA) Dois anos após os terríveis acontecimentos de 1983, as coisas parecem estar se acalmando na vida de William Afton, mas por quanto tempo ele conseguirá esconder sua verdadeira face? episodio 2025-12-25",
+    "thumb": "https://img.youtube.com/vi/7G3xoQCKcD8/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=7G3xoQCKcD8",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "FNAF: A SÉRIE | EPISÓDIO 2 REMASTERIZADO (TEASER OFICIAL)",
+    "subtitulo": "2025 • A hora está chegando! Confira um pequeno trecho exclusivo do remaster oficial do segundo episódio da série de Fnaf! Disponível em breve",
+    "tags": "FNAF: A SÉRIE | EPISÓDIO 2 REMASTERIZADO (TEASER OFICIAL) A hora está chegando! Confira um pequeno trecho exclusivo do remaster oficial do segundo episódio da série de Fnaf! Disponível em breve trailer 2025-12-25",
+    "thumb": "https://img.youtube.com/vi/NCiatcIBeCA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=NCiatcIBeCA",
+    "externo": true
+  },
+  {
+    "tipo": "especial",
+    "membros": false,
+    "titulo": "TUDO QUE VOCÊ PRECISA SABER SOBRE A SÉRIE ANIMADA DE THE COFFIN!",
+    "subtitulo": "2025 • Reunimos os principais pontos e curiosidades que vocês tinham sobre a nossa mais nova produção! Com direito a perguntas e respostas diretamente com os inscritos!",
+    "tags": "TUDO QUE VOCÊ PRECISA SABER SOBRE A SÉRIE ANIMADA DE THE COFFIN! Reunimos os principais pontos e curiosidades que vocês tinham sobre a nossa mais nova produção! Com direito a perguntas e respostas diretamente com os inscritos! especial 2025-09-01",
+    "thumb": "https://img.youtube.com/vi/gxEXQX7XBGg/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=gxEXQX7XBGg",
+    "externo": true
+  },
+  {
+    "tipo": "live",
+    "membros": true,
+    "titulo": "JOGANDO O FNAF NOVO! Secret of The Mimic",
+    "subtitulo": "2025 • Membros • Live especial de gameplay.",
+    "tags": "JOGANDO O FNAF NOVO! Secret of The Mimic Live especial de gameplay. live 2025-06-14",
+    "thumb": "https://img.youtube.com/vi/WY1f-WtO8RI/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=WY1f-WtO8RI",
+    "externo": true
+  },
+  {
+    "tipo": "especial",
+    "membros": true,
+    "titulo": "(STORYBOARD) THE COFFIN OF ANDY AND LEYLEY: A SÉRIE | EPISÓDIO PILOTO",
+    "subtitulo": "2025 • Membros • Confira os storyboards originais do episódio piloto, ilustrados por LunahRapper!",
+    "tags": "(STORYBOARD) THE COFFIN OF ANDY AND LEYLEY: A SÉRIE | EPISÓDIO PILOTO Confira os storyboards originais do episódio piloto, ilustrados por LunahRapper! especial 2025-04-26",
+    "thumb": "https://img.youtube.com/vi/w4fDZHIbTPI/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=w4fDZHIbTPI",
+    "externo": true
+  },
+  {
+    "tipo": "episodio",
+    "membros": false,
+    "titulo": "THE COFFIN OF ANDY AND LEYLEY: A SÉRIE | EPISÓDIO PILOTO",
+    "subtitulo": "2025 • Andy e Leyley sempre tiveram uma relação conturbada. Mas quando Leyley descobre que sua amiga está interessada em seu irmão, ela decide que isso não pode ficar sem consequências. Então, ela propõe a Andy uma ideia inusitada: dar uma \"lição\" na garota.",
+    "tags": "THE COFFIN OF ANDY AND LEYLEY: A SÉRIE | EPISÓDIO PILOTO Andy e Leyley sempre tiveram uma relação conturbada. Mas quando Leyley descobre que sua amiga está interessada em seu irmão, ela decide que isso não pode ficar sem consequências. Então, ela propõe a Andy uma ideia inusitada: dar uma \"lição\" na garota. episodio 2025-02-22",
+    "thumb": "https://img.youtube.com/vi/UD1Ed0PLuJM/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=UD1Ed0PLuJM",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "THE COFFIN OF ANDY AND LEYLEY: A SÉRIE | TRAILER OFICIAL DO EPISÓDIO PILOTO",
+    "subtitulo": "2025 • A história acompanha Andy, um jovem atormentado por um passado sombrio, e Leyley, irmã de Andy, que é seriamente obcecada por seu irmão, e fará de tudo para ter ele só para si. Unidos por um laço de sangue, mas assombrados por segredos inquietantes, os dois embarcam em uma jornada macabra que os levará ao limite de suas sanidades. Enquanto enfrentam ameaças externas e os próprios demônios internos, a relação entre eles se torna cada vez mais complexa, expondo temas de codependência, culpa e redenção.",
+    "tags": "THE COFFIN OF ANDY AND LEYLEY: A SÉRIE | TRAILER OFICIAL DO EPISÓDIO PILOTO A história acompanha Andy, um jovem atormentado por um passado sombrio, e Leyley, irmã de Andy, que é seriamente obcecada por seu irmão, e fará de tudo para ter ele só para si. Unidos por um laço de sangue, mas assombrados por segredos inquietantes, os dois embarcam em uma jornada macabra que os levará ao limite de suas sanidades. Enquanto enfrentam ameaças externas e os próprios demônios internos, a relação entre eles se torna cada vez mais complexa, expondo temas de codependência, culpa e redenção. trailer 2025-02-07",
+    "thumb": "https://img.youtube.com/vi/aQskL4yEQ88/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=aQskL4yEQ88",
+    "externo": true
+  },
+  {
+    "tipo": "episodio",
+    "membros": false,
+    "titulo": "FIVE NIGHTS AT FREDDY'S: A SÉRIE | EPISÓDIO 1 REMASTER (A ERA DE OURO)",
+    "subtitulo": "2024 • William Afton e Henry Emily são parceiros de negócios que acabaram de abrir o seu restaurante tão sonhado, a Fredbear's Family Diner! Mal sabiam eles que esse sonho viria a se tornar o seu maior pesadelo.",
+    "tags": "FIVE NIGHTS AT FREDDY'S: A SÉRIE | EPISÓDIO 1 REMASTER (A ERA DE OURO) William Afton e Henry Emily são parceiros de negócios que acabaram de abrir o seu restaurante tão sonhado, a Fredbear's Family Diner! Mal sabiam eles que esse sonho viria a se tornar o seu maior pesadelo. episodio 2024-11-30",
+    "thumb": "https://img.youtube.com/vi/ULi8137Tmck/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ULi8137Tmck",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "FNAF: A SÉRIE | EPISÓDIO 1 REMASTERIZADO (TEASER OFICIAL)",
+    "subtitulo": "2024 • A hora está chegando! Confira um pequeno trecho exclusivo do remaster oficial do primeiro episódio da série de Fnaf!",
+    "tags": "FNAF: A SÉRIE | EPISÓDIO 1 REMASTERIZADO (TEASER OFICIAL) A hora está chegando! Confira um pequeno trecho exclusivo do remaster oficial do primeiro episódio da série de Fnaf! trailer 2024-10-31",
+    "thumb": "https://img.youtube.com/vi/Bx3NGUbcy6Y/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Bx3NGUbcy6Y",
+    "externo": true
+  },
+  {
+    "tipo": "episodio",
+    "membros": false,
+    "titulo": "A ORIGEM DE BELZEBU | RECORD OF RAGNAROK",
+    "subtitulo": "2024 • Belzebu é um dos deuses que vivem no reino dos céus, também conhecido como o \"Deus Solitário\". Devido a uma antiga lenda, todos tem medo de ter qualquer contato com ele. Porém, certo dia, 3 anjos tiveram coragem para tentar começar uma amizade.",
+    "tags": "A ORIGEM DE BELZEBU | RECORD OF RAGNAROK Belzebu é um dos deuses que vivem no reino dos céus, também conhecido como o \"Deus Solitário\". Devido a uma antiga lenda, todos tem medo de ter qualquer contato com ele. Porém, certo dia, 3 anjos tiveram coragem para tentar começar uma amizade. episodio 2024-05-19",
+    "thumb": "https://img.youtube.com/vi/QjXGz20pkgw/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=QjXGz20pkgw",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "A ORIGEM DE BELZEBU | Record of Ragnarok | TEASER TRAILER OFICIAL",
+    "subtitulo": "2024 • Belzebu é um dos deuses que vivem no reino dos céus, também conhecido como o \"Deus Solitário\". Devido a uma antiga lenda, todos tem medo de ter qualquer contato com ele. Porém, certo dia, 3 anjos tiveram coragem para tentar começar uma amizade.",
+    "tags": "A ORIGEM DE BELZEBU | Record of Ragnarok | TEASER TRAILER OFICIAL Belzebu é um dos deuses que vivem no reino dos céus, também conhecido como o \"Deus Solitário\". Devido a uma antiga lenda, todos tem medo de ter qualquer contato com ele. Porém, certo dia, 3 anjos tiveram coragem para tentar começar uma amizade. trailer 2024-05-18",
+    "thumb": "https://img.youtube.com/vi/d0_yHKYnv3U/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=d0_yHKYnv3U",
+    "externo": true
+  },
+  {
+    "tipo": "episodio",
+    "membros": false,
+    "titulo": "FIVE NIGHTS AT FREDDY'S: A SÉRIE | EPISÓDIO 2 (A OBRA PRIMA)",
+    "subtitulo": "2023 • Dois anos após os terríveis acontecimentos de 1983, as coisas parecem estar se acalmando na vida de William Afton, mas por quanto tempo ele conseguirá esconder sua verdadeira face?",
+    "tags": "FIVE NIGHTS AT FREDDY'S: A SÉRIE | EPISÓDIO 2 (A OBRA PRIMA) Dois anos após os terríveis acontecimentos de 1983, as coisas parecem estar se acalmando na vida de William Afton, mas por quanto tempo ele conseguirá esconder sua verdadeira face? episodio 2023-12-17",
+    "thumb": "https://img.youtube.com/vi/_yT9lcisNK4/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=_yT9lcisNK4",
+    "externo": true
+  },
+  {
+    "tipo": "especial",
+    "membros": false,
+    "titulo": "A Jornada até o Episódio 2 - Recapitulação",
+    "subtitulo": "2023 • O episódio 2 estará disponível no dia 17 de dezembro desse ano.",
+    "tags": "A Jornada até o Episódio 2 - Recapitulação O episódio 2 estará disponível no dia 17 de dezembro desse ano. especial 2023-12-16",
+    "thumb": "https://img.youtube.com/vi/uk_qvRu5QpM/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=uk_qvRu5QpM",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "CENA EXCLUSIVA DO EPISÓDIO 2!",
+    "subtitulo": "2023 • Episódio 2 disponível no dia 17/12/2023",
+    "tags": "CENA EXCLUSIVA DO EPISÓDIO 2! Episódio 2 disponível no dia 17/12/2023 trailer 2023-12-10",
+    "thumb": "https://img.youtube.com/vi/wyzYBt2YCZM/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=wyzYBt2YCZM",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "EPISÓDIO 2 \"A OBRA PRIMA\" | TRAILER OFICIAL (FNaF: A História)",
+    "subtitulo": "2023 • Dois anos após os terríveis acontecimentos de 1983, as coisas parecem estar se tranquilizando na vida de William Afton. Mas será que ele vai conseguir segurar sua verdadeira face por muito tempo?",
+    "tags": "EPISÓDIO 2 \"A OBRA PRIMA\" | TRAILER OFICIAL (FNaF: A História) Dois anos após os terríveis acontecimentos de 1983, as coisas parecem estar se tranquilizando na vida de William Afton. Mas será que ele vai conseguir segurar sua verdadeira face por muito tempo? trailer 2023-09-04",
+    "thumb": "https://img.youtube.com/vi/2vSrz0Ky6q0/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=2vSrz0Ky6q0",
+    "externo": true
+  },
+  {
+    "tipo": "episodio",
+    "membros": false,
+    "titulo": "FIVE NIGHTS AT FREDDY'S: A SÉRIE | EPISÓDIO 1 (A ERA DE OURO) - ORIGINAL",
+    "subtitulo": "2022 • William Afton e Henry Emily são parceiros de negócios que acabaram de abrir o seu restaurante tão sonhado, a Fredbear's Family Diner! Mal sabiam eles que esse sonho viria a se tornar o seu maior pesadelo.",
+    "tags": "FIVE NIGHTS AT FREDDY'S: A SÉRIE | EPISÓDIO 1 (A ERA DE OURO) - ORIGINAL William Afton e Henry Emily são parceiros de negócios que acabaram de abrir o seu restaurante tão sonhado, a Fredbear's Family Diner! Mal sabiam eles que esse sonho viria a se tornar o seu maior pesadelo. episodio 2022-11-11",
+    "thumb": "https://img.youtube.com/vi/FKiiQCXGvXA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=FKiiQCXGvXA",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "FIVE NIGHTS AT FREDDY'S: A HISTÓRIA | TEMPORADA 1 | TRAILER OFICIAL",
+    "subtitulo": "2022 • O nosso maior projeto está prestes a ser exibido aqui no canal no dia 31 de outubro!",
+    "tags": "FIVE NIGHTS AT FREDDY'S: A HISTÓRIA | TEMPORADA 1 | TRAILER OFICIAL O nosso maior projeto está prestes a ser exibido aqui no canal no dia 31 de outubro! trailer 2022-06-22",
+    "thumb": "https://img.youtube.com/vi/uX42ivSHg6Y/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=uX42ivSHg6Y",
+    "externo": true
+  },
+  {
+    "tipo": "trailer",
+    "membros": false,
+    "titulo": "Teaser - FNAF PROJECT - Sr Dio",
+    "subtitulo": "2022 • Créditos:",
+    "tags": "Teaser - FNAF PROJECT - Sr Dio Créditos: trailer 2022-01-21",
+    "thumb": "https://img.youtube.com/vi/euXQUrUoR9g/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=euXQUrUoR9g",
+    "externo": true
+  },
+  {
+    "tipo": "especial",
+    "membros": true,
+    "titulo": "PERGUNTAS E REPOSTAS SOBRE A SÉRIE DE FNAF! - (Episódio 1)",
+    "subtitulo": "2023 • Membros",
+    "tags": "PERGUNTAS E REPOSTAS SOBRE A SÉRIE DE FNAF! - (Episódio 1) Conteúdo exclusivo para membros. especial 2023-03-27",
+    "thumb": "https://img.youtube.com/vi/GDdSvtVuYEE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=GDdSvtVuYEE",
+    "externo": true
+  },
+  {
+    "tipo": "especial",
+    "membros": true,
+    "titulo": "\"Você é feliz?\" Cena deletada (FNAF)",
+    "subtitulo": "2022 • Membros",
+    "tags": "\"Você é feliz?\" Cena deletada (FNAF) Conteúdo exclusivo para membros. especial 2022-11-15",
+    "thumb": "https://img.youtube.com/vi/ouCCy4hNCDk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ouCCy4hNCDk",
+    "externo": true
+  },
+  {
+    "tipo": "especial",
+    "membros": true,
+    "titulo": "\"FREDBEAR AND FRIENDS\" Cena Extra (FNAF)",
+    "subtitulo": "2022 • Membros",
+    "tags": "\"FREDBEAR AND FRIENDS\" Cena Extra (FNAF) Conteúdo exclusivo para membros. especial 2022-11-15",
+    "thumb": "https://img.youtube.com/vi/RnKM8jahGgE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=RnKM8jahGgE",
+    "externo": true
+  },
+  {
+    "tipo": "live",
+    "membros": true,
+    "titulo": "NOVIDADES SOBRE A SÉRIE DE THE COFFIN! - Novo estilo de arte + Q&A",
+    "subtitulo": "2025 • Membros",
+    "tags": "NOVIDADES SOBRE A SÉRIE DE THE COFFIN! - Novo estilo de arte + Q&A Conteúdo exclusivo para membros. live 2025-04-24",
+    "thumb": "https://img.youtube.com/vi/gBqy-FPX1J8/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=gBqy-FPX1J8",
+    "externo": true
+  },
+  {
+    "tipo": "live",
+    "membros": true,
+    "titulo": "CONVERSANDO SOBRE O FUTURO DA SÉRIE DE COFFIN! | Celebrando 30k de Inscritos + 1M de Views no Canal",
+    "subtitulo": "2025 • Membros",
+    "tags": "CONVERSANDO SOBRE O FUTURO DA SÉRIE DE COFFIN! | Celebrando 30k de Inscritos + 1M de Views no Canal Conteúdo exclusivo para membros. live 2025-03-08",
+    "thumb": "https://img.youtube.com/vi/AxZgso0Lgtg/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=AxZgso0Lgtg",
+    "externo": true
+  },
+  {
+    "tipo": "live",
+    "membros": true,
+    "titulo": "AFTER PARTY - ESTREIA EPISÓDIO 1 FNAF -",
+    "subtitulo": "2022 • Membros",
+    "tags": "AFTER PARTY - ESTREIA EPISÓDIO 1 FNAF - Conteúdo exclusivo para membros. live 2022-11-12",
+    "thumb": "https://img.youtube.com/vi/yHziQc9PrEU/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=yHziQc9PrEU",
+    "externo": true
+  },
+  {
+    "tipo": "live",
+    "membros": true,
+    "titulo": "COMENTANDO SOBRE O EPISÓDIO PILOTO DA SÉRIE DE THE COFFIN OF ANDY AND LEYLEY",
+    "subtitulo": "2025 • Membros • Vem conversar com a gente!",
+    "tags": "COMENTANDO SOBRE O EPISÓDIO PILOTO DA SÉRIE DE THE COFFIN OF ANDY AND LEYLEY Vem conversar com a gente! live 2025-02-22",
+    "thumb": "https://img.youtube.com/vi/akSxs1ypojE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=akSxs1ypojE",
+    "externo": true
+  },
+  {
+    "tipo": "live",
+    "membros": true,
+    "titulo": "COMENTANDO SOBRE O EPISÓDIO 1 DA SÉRIE DE FNAF!",
+    "subtitulo": "2024 • Membros • Vem conversar com a gente!",
+    "tags": "COMENTANDO SOBRE O EPISÓDIO 1 DA SÉRIE DE FNAF! Vem conversar com a gente! live 2024-12-01",
+    "thumb": "https://img.youtube.com/vi/z_XFcmkH0bE/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=z_XFcmkH0bE",
+    "externo": true
+  },
+  {
+    "tipo": "live",
+    "membros": true,
+    "titulo": "AFTER PARTY EPISÓDIO 2",
+    "subtitulo": "2023 • Membros • Conversa sobre o EPISÓDIO 2",
+    "tags": "AFTER PARTY EPISÓDIO 2 Conversa sobre o EPISÓDIO 2 live 2023-12-18",
+    "thumb": "https://img.youtube.com/vi/tJzLC8rO5ZM/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=tJzLC8rO5ZM",
+    "externo": true
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Ricardo Vasconcelos",
+    "subtitulo": "William Afton — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série William Afton PT dublador elenco",
+    "thumb": "images/cast/radiovitrolaonline.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "PixelPietro",
+    "subtitulo": "Henry Emily, Freddy & Funtime Freddy — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Henry Emily, Freddy & Funtime Freddy PT dublador elenco",
+    "thumb": "images/cast/pixelpietro.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Sr Dio",
+    "subtitulo": "Michael Afton — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Michael Afton PT dublador elenco",
+    "thumb": "images/cast/sr_dio.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Sopinha",
+    "subtitulo": "Elizabeth Afton — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Elizabeth Afton PT dublador elenco",
+    "thumb": "images/cast/sopinhaletters.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Dippertale :D",
+    "subtitulo": "Evan Afton — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Evan Afton PT dublador elenco",
+    "thumb": "images/cast/dippertale.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Feh",
+    "subtitulo": "Charlotte Emily & Bon-Bon — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Charlotte Emily & Bon-Bon PT dublador elenco",
+    "thumb": "images/cast/fehdubs.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "VIRALQUEST VQ",
+    "subtitulo": "Narrador — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Narrador PT dublador elenco",
+    "thumb": "images/cast/viralquestvq.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "2.Zé",
+    "subtitulo": "Phone Guy — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Phone Guy PT dublador elenco",
+    "thumb": "images/cast/2pontoze.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Emma Dubs",
+    "subtitulo": "Susie & Garota do Plushtrap — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Susie & Garota do Plushtrap PT dublador elenco",
+    "thumb": "images/cast/emmadubsoficial.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Yuh Das Dublagens",
+    "subtitulo": "Cassidy — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Cassidy PT dublador elenco",
+    "thumb": "images/cast/yuhdasdublagens.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Caio Nogaroto",
+    "subtitulo": "Clay Burke — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Clay Burke PT dublador elenco",
+    "thumb": "images/cast/caionogaroto.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Iron Master",
+    "subtitulo": "Larson — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Larson PT dublador elenco",
+    "thumb": "images/cast/ironmasterprod.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Seal",
+    "subtitulo": "Bonnie — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Bonnie PT dublador elenco",
+    "thumb": "images/cast/seal.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "D.Y.A",
+    "subtitulo": "Chica — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Chica PT dublador elenco",
+    "thumb": "images/cast/dyaoficial_.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Core",
+    "subtitulo": "Anunciante — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Anunciante PT dublador elenco",
+    "thumb": "images/cast/coredasantigas.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Terrorizando",
+    "subtitulo": "Membro do Conselho — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Membro do Conselho PT dublador elenco",
+    "thumb": "images/cast/terrorizando.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Professor Noslen",
+    "subtitulo": "Professor da Creche — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Professor da Creche PT dublador elenco",
+    "thumb": "images/cast/professornoslen.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Akira",
+    "subtitulo": "Secretário & Valentão (Máscara do Bonnie) — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Secretário & Valentão (Máscara do Bonnie) PT dublador elenco",
+    "thumb": "images/cast/akirazg.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Elis Lessa",
+    "subtitulo": "Patricia — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Patricia PT dublador elenco",
+    "thumb": "images/cast/elis_lessa.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Papyrus Da Batata",
+    "subtitulo": "Entrevistador — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Entrevistador PT dublador elenco",
+    "thumb": "images/cast/papyrusdabatata.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "MrL3O",
+    "subtitulo": "Valentão (Máscara do Freddy) — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Valentão (Máscara do Freddy) PT dublador elenco",
+    "thumb": "images/cast/mrl3o.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Sr. Noir",
+    "subtitulo": "Valentão 1 — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Valentão 1 PT dublador elenco",
+    "thumb": "images/cast/sr_noir.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Tiw ⋆ Cozmo",
+    "subtitulo": "Valentão 2 — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Valentão 2 PT dublador elenco",
+    "thumb": "images/cast/tiwcozmo.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "BonnieDubsStudio",
+    "subtitulo": "Valentão 3 — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Valentão 3 PT dublador elenco",
+    "thumb": "images/cast/bonniedubsstudio.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "ChisaneBunny",
+    "subtitulo": "Garota de Vestido Laranja — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Garota de Vestido Laranja PT dublador elenco",
+    "thumb": "images/cast/chisanebunny.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Karine Salman",
+    "subtitulo": "Garota dos Brinquedos — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Garota dos Brinquedos PT dublador elenco",
+    "thumb": "images/cast/karine_salman.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Vicgamer 22",
+    "subtitulo": "Garoto do Balão Rosa — Five Nights at Freddy's: A Série",
+    "tags": "fnaf Five Nights at Freddy's: A Série Garoto do Balão Rosa PT dublador elenco",
+    "thumb": "images/cast/vicgamer_22.jpg",
+    "url": "bonk-show/series/fnaf/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Rodolfo Novaes",
+    "subtitulo": "Andy / Andrew Graves (Episódio Piloto) — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andy / Andrew Graves (Episódio Piloto) PT dublador elenco",
+    "thumb": "images/cast/rodolfo_novaes.jpg?v=2",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Rapha Rocha",
+    "subtitulo": "Ashley Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Ashley Graves PT dublador elenco",
+    "thumb": "images/cast/rapha_rocha.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Rafael Cappelli",
+    "subtitulo": "Andy — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andy PT dublador elenco",
+    "thumb": "images/cast/rafael_cappelli.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Mih Domínguez",
+    "subtitulo": "Leyley — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Leyley PT dublador elenco",
+    "thumb": "images/cast/mih_dominguez.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Purple Moony",
+    "subtitulo": "Nina Mason — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Nina Mason PT dublador elenco",
+    "thumb": "images/cast/purple_moony.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Everin",
+    "subtitulo": "Julia — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Julia PT dublador elenco",
+    "thumb": "images/cast/everin.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Samia",
+    "subtitulo": "Jane — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Jane PT dublador elenco",
+    "thumb": "images/cast/samia.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Mariana Torres",
+    "subtitulo": "Renee Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Renee Graves PT dublador elenco",
+    "thumb": "images/cast/mariana_torres.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Diego Cruz",
+    "subtitulo": "Douglas Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Douglas Graves PT dublador elenco",
+    "thumb": "images/cast/diego_cruz.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Francisco Junior",
+    "subtitulo": "Lorde Desconhecido — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Lorde Desconhecido PT dublador elenco",
+    "thumb": "images/cast/francisco_junior.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Ángel de la Cruz [ES]",
+    "subtitulo": "Andy / Andrew Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andy / Andrew Graves ES dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Denisse Fuentes [ES]",
+    "subtitulo": "Ashley / Leyley — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Ashley / Leyley ES dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Sinai Cabrera [ES]",
+    "subtitulo": "Nina Mason — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Nina Mason ES dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Alexandre Herlemann [FR]",
+    "subtitulo": "Andy Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andy Graves FR dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Sekiro Magne [FR]",
+    "subtitulo": "Andrew Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andrew Graves FR dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Maelyne Panek [FR]",
+    "subtitulo": "Ashley / Leyley Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Ashley / Leyley Graves FR dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Lilou Bazzana [FR]",
+    "subtitulo": "Nina Mason — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Nina Mason FR dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Ник Павлов [RU]",
+    "subtitulo": "Andrew Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andrew Graves RU dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Иван Шухин [RU]",
+    "subtitulo": "Andy Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andy Graves RU dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Сар-Герел Менкенова [RU]",
+    "subtitulo": "Leyley — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Leyley RU dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Изабелла Михеева [RU]",
+    "subtitulo": "Ashley Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Ashley Graves RU dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Мария Логинова [RU]",
+    "subtitulo": "Nina Mason — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Nina Mason RU dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Evren Şenkaya [TR]",
+    "subtitulo": "Andy / Andrew Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andy / Andrew Graves TR dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Öykü Mimmeli [TR]",
+    "subtitulo": "Ashley / Leyley — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Ashley / Leyley TR dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Bilge Akyüz [TR]",
+    "subtitulo": "Nina Mason — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Nina Mason TR dublador elenco",
+    "thumb": "",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  }
+]

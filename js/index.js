@@ -79,7 +79,7 @@ function formatarData(dataISO) {
 }
 
 // Carregar carrosséis da Home a partir dos videos.json de cada canal
-async function carregarCarrosselHome(containerId, jsonPath, limite = 8) {
+async function carregarCarrosselHome(containerId, jsonPath, limite = 12) {
   const container = document.getElementById(containerId);
   if (!container) return;
 
@@ -375,3 +375,230 @@ async function carregarElenco() {
 }
 
 carregarElenco();
+
+// ===== Modal de Pesquisa Global (Procurar) =====
+(function iniciarPesquisaGlobal() {
+  const scriptAtual = Array.from(document.scripts).find(s => s.src && s.src.includes('js/index.js'));
+  const siteRoot = scriptAtual ? new URL('../', scriptAtual.src).href : '/';
+
+  let indice = null;
+  let filtroAtual = 'tudo';
+  let selectedIndex = -1;
+
+  function normalizar(texto) {
+    return (texto || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function resolverUrl(caminho) {
+    if (!caminho) return '';
+    if (/^https?:\/\//i.test(caminho)) return caminho;
+    return new URL(caminho, siteRoot).href;
+  }
+
+  function obterIniciais(nome) {
+    return (nome || '?')
+      .replace(/\[.*?\]/g, '')
+      .trim()
+      .split(/\s+/)
+      .slice(0, 2)
+      .map(p => p[0] || '')
+      .join('')
+      .toUpperCase();
+  }
+
+  const overlay = document.createElement('div');
+  overlay.className = 'search-overlay';
+  overlay.setAttribute('aria-hidden', 'true');
+  overlay.innerHTML = `
+    <div class="search-modal" role="dialog" aria-modal="true" aria-label="Procurar no Bonk Studios">
+      <div class="search-input-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="global-search-input" placeholder="Procurar séries, episódios, trailers, elenco..." autocomplete="off">
+        <button type="button" class="search-close-btn" aria-label="Fechar pesquisa">ESC</button>
+      </div>
+      <div class="search-filters">
+        <button type="button" class="search-filter-btn active" data-filter="tudo">Tudo</button>
+        <button type="button" class="search-filter-btn" data-filter="serie">Séries</button>
+        <button type="button" class="search-filter-btn" data-filter="episodio">Episódios</button>
+        <button type="button" class="search-filter-btn" data-filter="trailer">Trailers</button>
+        <button type="button" class="search-filter-btn" data-filter="short">Shorts</button>
+        <button type="button" class="search-filter-btn" data-filter="live">Lives</button>
+        <button type="button" class="search-filter-btn" data-filter="especial">Extras</button>
+        <button type="button" class="search-filter-btn" data-filter="membros">Membros</button>
+        <button type="button" class="search-filter-btn" data-filter="elenco">Elenco</button>
+      </div>
+      <div class="search-results" id="global-search-results"></div>
+    </div>
+  `;
+  document.body.appendChild(overlay);
+
+  const input = overlay.querySelector('#global-search-input');
+  const resultsBox = overlay.querySelector('#global-search-results');
+  const closeBtn = overlay.querySelector('.search-close-btn');
+  const filterBtns = overlay.querySelectorAll('.search-filter-btn');
+
+  const labelsTipo = {
+    serie: 'Série',
+    episodio: 'Episódio',
+    trailer: 'Trailer',
+    short: 'Short',
+    live: 'Live',
+    especial: 'Extra',
+    elenco: 'Elenco'
+  };
+
+  async function carregarIndice() {
+    if (indice !== null) return indice;
+    try {
+      const res = await fetch(`${siteRoot}data/search.json`, { cache: 'no-store' });
+      if (!res.ok) throw new Error('Falha ao carregar search.json');
+      indice = await res.json();
+    } catch (e) {
+      console.error('Erro na pesquisa:', e);
+      indice = [];
+    }
+    return indice;
+  }
+
+  function atualizarSelecao(itens) {
+    itens.forEach((el, idx) => el.classList.toggle('selected', idx === selectedIndex));
+    if (selectedIndex >= 0 && itens[selectedIndex]) {
+      itens[selectedIndex].scrollIntoView({ block: 'nearest' });
+    }
+  }
+
+  function renderizarResultados() {
+    if (!indice) return;
+    const termo = normalizar(input.value.trim());
+    selectedIndex = -1;
+
+    let filtrados = indice.filter(item => {
+      if (filtroAtual === 'tudo') {
+        if (item.tipo === 'short') return false;
+        if (!termo) {
+          return item.tipo === 'serie' || item.tipo === 'episodio' || item.tipo === 'trailer';
+        }
+      } else if (filtroAtual === 'membros') {
+        if (!item.membros) return false;
+      } else if (item.tipo !== filtroAtual) {
+        return false;
+      }
+
+      if (!termo) return true;
+      const textoBusca = normalizar(`${item.titulo} ${item.subtitulo} ${item.tags || ''}`);
+      return textoBusca.includes(termo);
+    });
+
+    if (!termo && filtroAtual === 'tudo') {
+      filtrados = filtrados.slice(0, 12);
+    }
+
+    if (filtrados.length === 0) {
+      resultsBox.innerHTML = `<div class="search-empty">Nenhum resultado encontrado para "${input.value}".</div>`;
+      return;
+    }
+
+    resultsBox.innerHTML = filtrados.map(item => {
+      const href = resolverUrl(item.url);
+      const thumb = resolverUrl(item.thumb);
+      const attrs = item.externo ? ' target="_blank" rel="noopener noreferrer"' : '';
+      const thumbHtml = thumb
+        ? `<img src="${thumb}" alt="${item.titulo}" class="search-item-thumb${item.tipo === 'elenco' ? ' is-cast' : ''}" loading="lazy">`
+        : `<div class="search-item-placeholder" aria-hidden="true">${obterIniciais(item.titulo)}</div>`;
+
+      const badgePrincipal = item.badge || labelsTipo[item.tipo] || item.tipo;
+      const badgeMembros = item.membros ? `<span class="search-badge is-member">Membros</span>` : '';
+
+      return `
+        <a href="${href}" class="search-item"${attrs}>
+          ${thumbHtml}
+          <div class="search-item-info">
+            <h4>${item.titulo}</h4>
+            <span>${item.subtitulo}</span>
+          </div>
+          <div class="search-badges">
+            ${badgeMembros}
+            <span class="search-badge">${badgePrincipal}</span>
+          </div>
+        </a>
+      `;
+    }).join('');
+  }
+
+  async function abrirModal() {
+    overlay.classList.add('open');
+    overlay.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    await carregarIndice();
+    renderizarResultados();
+    setTimeout(() => input.focus(), 50);
+  }
+
+  function fecharModal() {
+    overlay.classList.remove('open');
+    overlay.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    if (link.textContent.trim().toLowerCase() === 'procurar') {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        abrirModal();
+      });
+    }
+  });
+
+  input.addEventListener('input', renderizarResultados);
+  closeBtn.addEventListener('click', fecharModal);
+  overlay.addEventListener('click', e => {
+    if (e.target === overlay) fecharModal();
+  });
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      filtroAtual = btn.dataset.filter;
+      renderizarResultados();
+      input.focus();
+    });
+  });
+
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      overlay.classList.contains('open') ? fecharModal() : abrirModal();
+      return;
+    }
+
+    if (!overlay.classList.contains('open')) return;
+
+    if (e.key === 'Escape') {
+      fecharModal();
+      return;
+    }
+
+    const itens = resultsBox.querySelectorAll('.search-item');
+    if (!itens.length) return;
+
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      selectedIndex = (selectedIndex + 1) % itens.length;
+      atualizarSelecao(itens);
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      selectedIndex = (selectedIndex - 1 + itens.length) % itens.length;
+      atualizarSelecao(itens);
+    } else if (e.key === 'Enter' && selectedIndex >= 0) {
+      e.preventDefault();
+      itens[selectedIndex].click();
+    }
+  });
+})();

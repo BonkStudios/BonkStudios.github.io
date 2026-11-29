@@ -19,3 +19,4 @@ Gemfile.lock
 
 atualizar_videos.py
 atualizar_creditos.py
+gerar_search.py
