@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página não encontrada | Bonk Studios</title>
+  <link rel="stylesheet" href="/css/index.css">
+  <link rel="icon" type="image/x-icon" href="/images/bonk_studios_favicon.ico">
+  <style>
+    .error-page {
+      min-height: calc(100vh - 160px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .error-code {
+      font-family: 'Luckiest Guy', cursive;
+      font-size: clamp(5rem, 16vw, 9rem);
+      line-height: 1;
+      color: var(--show-accent);
+      text-shadow: 0 8px 30px rgba(255, 180, 33, 0.25);
+      margin-bottom: 10px;
+    }
+
+    .error-page h1 {
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      margin-bottom: 12px;
+    }
+
+    .error-page p {
+      color: #aaa;
+      max-width: 480px;
+      margin-bottom: 28px;
+      font-size: 1rem;
+    }
+
+    .error-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .error-btn-primary,
+    .error-btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .error-btn-primary {
+      background: var(--show-accent);
+      color: #111;
+      border: none;
+    }
+
+    .error-btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .error-btn-primary:hover,
+    .error-btn-secondary:hover {
+      transform: translateY(-2px);
+    }
+
+    .error-btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <a href="/">
+        <img src="/images/logos/bonk_show_logo_no_background_fitToImage.png" alt="Mascote Bonk Show" class="nav-logo-img">
+        Bonk Studios
+      </a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="#" id="nav-search-link">Procurar</a></li>
+        <li><a href="/bonk-show/">Bonk Show</a></li>
+        <li><a href="/bonk-music/">Bonk Music</a></li>
+        <li><a href="/bonk-play/">Bonk Play</a></li>
+        <li><a href="/bonk-expo/">Bonk Expo</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger">&#9776;</div>
+  </header>
+
+  <main class="error-page">
+    <div class="error-code">404</div>
+    <h1>Esta página desapareceu...</h1>
+    <p>O link pode estar antigo ou a página ainda está em produção. Volta à página inicial ou usa a pesquisa para encontrar o que procuras.</p>
+    <div class="error-actions">
+      <a href="/" class="error-btn-primary">Voltar à Home</a>
+      <button type="button" class="error-btn-secondary" id="open-search-404">Procurar no site</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Bonk Studios. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="/js/index.js"></script>
+  <script>
+    document.getElementById('open-search-404')?.addEventListener('click', () => {
+      document.getElementById('nav-search-link')?.click();
+    });
+  </script>
+</body>
+</html>
