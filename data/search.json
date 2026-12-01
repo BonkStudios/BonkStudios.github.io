@@ -2,26 +2,34 @@
   {
     "tipo": "serie",
     "titulo": "Five Nights at Freddy's: A Série",
-    "subtitulo": "Bonk Show • 16+ • Animação • Terror • Mistério • 6 Episódios (Em Produção)",
+    "subtitulo": "Bonk Show • 16+ • Em Produção • Animação • Terror • Mistério",
     "tags": "fnaf Após tragédias devastadoras despedaçarem a família Afton, Michael, o filho sobrevivente, embarca na missão de deter os planos malignos de seu pai, William Afton — uma encarnação do mal que, de alguma forma, sempre volta. Uma jornada arrepiante onde a linha entre o passado e o presente se desvanece e os horrores da Freddy Fazbear's Pizza ganham vida.",
     "thumb": "images/thumbs/fnaf_thumb.jpg",
     "url": "bonk-show/series/fnaf/index.html"
   },
   {
     "tipo": "serie",
-    "titulo": "The Coffin of Andy and Leyley: A Série",
-    "subtitulo": "Bonk Show • 16+ • Animação • Suspense • 6 Episódios (Em Produção)",
-    "tags": "tcoaal A história acompanha Andy, um jovem assombrado por um passado sombrio, e Leyley, a sua irmã profundamente obcecada por ele. Unidos pelo sangue e por segredos perturbadores, os dois embarcam numa jornada macabra que expõe os limites da sanidade, da codependência e da culpa.",
-    "thumb": "images/thumbs/tcoaal_thumb.jpg",
-    "url": "bonk-show/series/tcoaal/index.html"
+    "titulo": "Hazbin Stories: Alastor",
+    "subtitulo": "Bonk Show • 16+ • Em Produção • Animação • Suspense • Mistério",
+    "tags": "inferno Na Nova Orleans dos anos 20, acompanhe o jovem prodígio Augustin, que encanta multidões com sua voz, e que fará de tudo para se tornar uma estrela do rádio.",
+    "thumb": "images/thumbs/inferno_thumb.jpg",
+    "url": "bonk-show/series/inferno/index.html"
   },
   {
     "tipo": "serie",
-    "titulo": "Anátema",
-    "subtitulo": "Bonk Show • 16+ • Animação • Ação • Drama • 1 Episódio (Cancelada)",
-    "tags": "anatema record of ragnarok shuumatsu no valkyrie belzebu nikola tesla No oitavo round do Ragnarok, Belzebu — o deus solitário que carrega dentro de si um mal imensurável — enfrenta Nikola Tesla, o génio visionário que transforma a ciência em arma para desafiar um deus. Movido pela dor da perda e pela fúria, Belzebu luta para vingar um amigo caído: conseguirá a luz do conhecimento humano resistir à escuridão?",
+    "titulo": "Luz vs Escuridão",
+    "subtitulo": "Bonk Show • 16+ • Cancelada • Animação • Ação • Drama",
+    "tags": "anatema No oitavo round do Ragnarok, Belzebu — o deus solitário que carrega dentro de si um mal imensurável — enfrenta Nikola Tesla, o génio visionário que transforma a ciência em arma para desafiar um deus. Movido pela dor da perda e pela fúria, Belzebu luta para vingar um amigo caído: conseguirá a luz do conhecimento humano resistir à escuridão?",
     "thumb": "images/thumbs/anatema_thumb.jpg",
     "url": "bonk-show/series/anatema/index.html"
+  },
+  {
+    "tipo": "serie",
+    "titulo": "The Coffin of Andy and Leyley: A Série",
+    "subtitulo": "Bonk Show • 16+ • Em Produção • Animação • Suspense",
+    "tags": "tcoaal A história acompanha Andy, um jovem assombrado por um passado sombrio, e Leyley, a sua irmã profundamente obcecada por ele. Unidos pelo sangue e por segredos perturbadores, os dois embarcam numa jornada macabra que expõe os limites da sanidade, da codependência e da culpa.",
+    "thumb": "images/thumbs/tcoaal_thumb.jpg",
+    "url": "bonk-show/series/tcoaal/index.html"
   },
   {
     "tipo": "trailer",
@@ -545,6 +553,150 @@
   },
   {
     "tipo": "elenco",
+    "titulo": "Thomas Sales",
+    "subtitulo": "Belzebu — Anátema",
+    "tags": "anatema Anátema Belzebu PT dublador elenco",
+    "thumb": "images/cast/thomas_sales.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "VIRALQUEST VQ",
+    "subtitulo": "Narrador — Anátema",
+    "tags": "anatema Anátema Narrador PT dublador elenco",
+    "thumb": "images/cast/viralquestvq.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Yasmim Reis",
+    "subtitulo": "Lilith — Anátema",
+    "tags": "anatema Anátema Lilith PT dublador elenco",
+    "thumb": "images/cast/yasmim_reis.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Pietro Durães",
+    "subtitulo": "Lúcifer — Anátema",
+    "tags": "anatema Anátema Lúcifer PT dublador elenco",
+    "thumb": "images/cast/pixelpietro.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Lippe Freitas",
+    "subtitulo": "Samel — Anátema",
+    "tags": "anatema Anátema Samel PT dublador elenco",
+    "thumb": "images/cast/lippe_freitas.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Akira",
+    "subtitulo": "Azazel — Anátema",
+    "tags": "anatema Anátema Azazel PT dublador elenco",
+    "thumb": "images/cast/akirazg.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Kiyo",
+    "subtitulo": "Satanás — Anátema",
+    "tags": "anatema Anátema Satanás PT dublador elenco",
+    "thumb": "images/cast/kiyo.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Tiw Cozmo",
+    "subtitulo": "Homem Preocupado 1 — Anátema",
+    "tags": "anatema Anátema Homem Preocupado 1 PT dublador elenco",
+    "thumb": "images/cast/tiwcozmo.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Máquina de Dublagens",
+    "subtitulo": "Homem Preocupado 2 — Anátema",
+    "tags": "anatema Anátema Homem Preocupado 2 PT dublador elenco",
+    "thumb": "images/cast/maquinadedublagens.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "oAlê",
+    "subtitulo": "Anjo Preocupado — Anátema",
+    "tags": "anatema Anátema Anjo Preocupado PT dublador elenco",
+    "thumb": "images/cast/oale.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Hiro",
+    "subtitulo": "Homem com Medo — Anátema",
+    "tags": "anatema Anátema Homem com Medo PT dublador elenco",
+    "thumb": "images/cast/hiro.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Vicgamer 22",
+    "subtitulo": "Homem Amedrontado — Anátema",
+    "tags": "anatema Anátema Homem Amedrontado PT dublador elenco",
+    "thumb": "images/cast/vicgamer_22.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Sr.Noir",
+    "subtitulo": "Homem Aterrorizado — Anátema",
+    "tags": "anatema Anátema Homem Aterrorizado PT dublador elenco",
+    "thumb": "images/cast/sr_noir.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Operação Dubs",
+    "subtitulo": "Senhor Preocupado — Anátema",
+    "tags": "anatema Anátema Senhor Preocupado PT dublador elenco",
+    "thumb": "images/cast/operacao_dubs.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Rapha Rocha",
+    "subtitulo": "Mulher com Medo — Anátema",
+    "tags": "anatema Anátema Mulher com Medo PT dublador elenco",
+    "thumb": "images/cast/rapha_rocha.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "2.Zé",
+    "subtitulo": "Guardião do Pomar — Anátema",
+    "tags": "anatema Anátema Guardião do Pomar PT dublador elenco",
+    "thumb": "images/cast/2pontoze.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Papyrus da Batata",
+    "subtitulo": "Anjo Elegante — Anátema",
+    "tags": "anatema Anátema Anjo Elegante PT dublador elenco",
+    "thumb": "images/cast/papyrusdabatata.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Sr Dio",
+    "subtitulo": "Jovem Espectador — Anátema",
+    "tags": "anatema Anátema Jovem Espectador PT dublador elenco",
+    "thumb": "images/cast/sr_dio.jpg",
+    "url": "bonk-show/series/anatema/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
     "titulo": "Ricardo Vasconcelos",
     "subtitulo": "William Afton — Five Nights at Freddy's: A Série",
     "tags": "fnaf Five Nights at Freddy's: A Série William Afton PT dublador elenco",
@@ -553,7 +705,7 @@
   },
   {
     "tipo": "elenco",
-    "titulo": "PixelPietro",
+    "titulo": "Pietro Durães",
     "subtitulo": "Henry Emily, Freddy & Funtime Freddy — Five Nights at Freddy's: A Série",
     "tags": "fnaf Five Nights at Freddy's: A Série Henry Emily, Freddy & Funtime Freddy PT dublador elenco",
     "thumb": "images/cast/pixelpietro.jpg",
@@ -737,10 +889,10 @@
   },
   {
     "tipo": "elenco",
-    "titulo": "ChisaneBunny",
+    "titulo": "Manuela Leite",
     "subtitulo": "Garota de Vestido Laranja — Five Nights at Freddy's: A Série",
     "tags": "fnaf Five Nights at Freddy's: A Série Garota de Vestido Laranja PT dublador elenco",
-    "thumb": "images/cast/chisanebunny.jpg",
+    "thumb": "images/cast/manuela_leite.jpg",
     "url": "bonk-show/series/fnaf/index.html#cast-section"
   },
   {
@@ -761,10 +913,58 @@
   },
   {
     "tipo": "elenco",
+    "titulo": "Jeff Melo",
+    "subtitulo": "Alastor / Augustin — Hazbin Stories: Alastor",
+    "tags": "inferno Hazbin Stories: Alastor Alastor / Augustin PT dublador elenco",
+    "thumb": "images/cast/jeff_melo.jpg",
+    "url": "bonk-show/series/inferno/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Bianca Oliveira",
+    "subtitulo": "Mimzy / Mary — Hazbin Stories: Alastor",
+    "tags": "inferno Hazbin Stories: Alastor Mimzy / Mary PT dublador elenco",
+    "thumb": "images/cast/bianca_oliveira.jpg",
+    "url": "bonk-show/series/inferno/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "nikmouu",
+    "subtitulo": "Marie Laveau — Hazbin Stories: Alastor",
+    "tags": "inferno Hazbin Stories: Alastor Marie Laveau PT dublador elenco",
+    "thumb": "images/cast/nikmouu.jpg",
+    "url": "bonk-show/series/inferno/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "André Teixeira",
+    "subtitulo": "Robert Sinclair — Hazbin Stories: Alastor",
+    "tags": "inferno Hazbin Stories: Alastor Robert Sinclair PT dublador elenco",
+    "thumb": "images/cast/andre_teixeira.jpg",
+    "url": "bonk-show/series/inferno/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Manuela Leite",
+    "subtitulo": "Charlie Morningstar (Teaser) — Hazbin Stories: Alastor",
+    "tags": "inferno Hazbin Stories: Alastor Charlie Morningstar (Teaser) PT dublador elenco",
+    "thumb": "images/cast/manuela_leite.jpg",
+    "url": "bonk-show/series/inferno/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
     "titulo": "Rodolfo Novaes",
     "subtitulo": "Andy / Andrew Graves (Episódio Piloto) — The Coffin of Andy and Leyley: A Série",
     "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andy / Andrew Graves (Episódio Piloto) PT dublador elenco",
-    "thumb": "images/cast/rodolfo_novaes.jpg?v=2",
+    "thumb": "images/cast/rodolfo_novaes.jpg",
+    "url": "bonk-show/series/tcoaal/index.html#cast-section"
+  },
+  {
+    "tipo": "elenco",
+    "titulo": "Pedro Loc",
+    "subtitulo": "Andrew Graves — The Coffin of Andy and Leyley: A Série",
+    "tags": "tcoaal The Coffin of Andy and Leyley: A Série Andrew Graves PT dublador elenco",
+    "thumb": "images/cast/pedro_loc.jpg",
     "url": "bonk-show/series/tcoaal/index.html#cast-section"
   },
   {

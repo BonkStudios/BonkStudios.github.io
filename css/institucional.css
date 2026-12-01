@@ -1,0 +1,208 @@
+.inst-hero {
+  background: linear-gradient(180deg, #16161a 0%, #0d0d0d 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 70px 24px 50px;
+  text-align: center;
+}
+
+.inst-hero h1 {
+  font-size: 2.6rem;
+  color: var(--show-accent);
+  margin-bottom: 12px;
+}
+
+.inst-hero p {
+  max-width: 780px;
+  margin: 0 auto;
+  color: #bbb;
+  font-size: 1.05rem;
+}
+
+.inst-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 50px 24px 80px;
+}
+
+.inst-block {
+  margin-bottom: 42px;
+}
+
+.inst-block h2 {
+  font-size: 1.5rem;
+  color: #fff;
+  margin-bottom: 14px;
+  padding-left: 12px;
+  border-left: 4px solid var(--show-accent);
+}
+
+.inst-block p {
+  color: #ccc;
+  margin-bottom: 14px;
+  line-height: 1.75;
+}
+
+/* Grelha de Divisões (Sobre Nós) */
+.divisions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.division-card {
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.division-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--show-accent);
+}
+
+.division-card h3 {
+  color: var(--show-accent);
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.division-card p {
+  color: #aaa;
+  font-size: 0.94rem;
+  margin-bottom: 0;
+}
+
+/* Acordeão de FAQ (sem precisar de JS extra) */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.faq-item[open] {
+  border-color: rgba(255, 180, 33, 0.45);
+}
+
+.faq-item summary {
+  padding: 18px 22px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #fff;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 1.4rem;
+  color: var(--show-accent);
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-answer {
+  padding: 0 22px 20px;
+  color: #bbb;
+  line-height: 1.7;
+  font-size: 0.96rem;
+}
+
+.faq-answer a {
+  color: var(--show-accent);
+  text-decoration: none;
+}
+
+.faq-answer a:hover {
+  text-decoration: underline;
+}
+
+/* Lista de Obras Oficiais (Aviso Legal) */
+.legal-card {
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 16px;
+}
+
+.legal-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.legal-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.legal-list li:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.legal-list strong {
+  color: #fff;
+}
+
+.legal-list span {
+  color: #999;
+  font-size: 0.9rem;
+  display: block;
+}
+
+.legal-list a {
+  color: var(--show-accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.legal-list a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .inst-hero {
+    padding: 50px 18px 36px;
+  }
+
+  .inst-hero h1 {
+    font-size: 2rem;
+  }
+
+  .divisions-grid {
+    grid-template-columns: 1fr;
+  }
+}
