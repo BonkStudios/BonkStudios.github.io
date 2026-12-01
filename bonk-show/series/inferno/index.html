@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hazbin Stories: Alastor | Bonk Show</title>
+
+  <meta name="description" content="Na Nova Orleans dos anos 20, acompanhe o jovem prodígio Augustin, que encanta multidões com sua voz, e que fará de tudo para se tornar uma estrela do rádio.">
+  <meta name="theme-color" content="#E63946">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bonk Studios">
+  <meta property="og:title" content="Hazbin Stories: Alastor | Bonk Show">
+  <meta property="og:description" content="Na Nova Orleans dos anos 20, acompanhe o jovem prodígio Augustin, que encanta multidões com sua voz, e que fará de tudo para se tornar uma estrela do rádio.">
+  <meta property="og:url" content="https://www.bonkstudios.com.br/bonk-show/series/inferno/">
+  <meta property="og:image" content="https://www.bonkstudios.com.br/images/thumbs/inferno_sharecard_thumb.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../../../css/index.css">
+  <link rel="stylesheet" href="../../../css/serie.css">
+  <link rel="icon" type="image/x-icon" href="../../../images/bonk_studios_favicon.ico">
+  <style>
+    /* Cores temáticas */
+    :root {
+      --serie-accent: #E63946;
+      --serie-secondary: #B0FF49;
+      --show-accent: #E63946;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar adaptada -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="../../../">
+        <img src="../../../images/logos/bonk_show_logo_no_background_fitToImage.png" alt="Mascote Bonk Show" class="nav-logo-img">
+        Bonk Studios
+      </a>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../../../">Home</a></li>
+        <li><a href="#">Procurar</a></li>
+        <li><a href="../../" style="color: var(--serie-accent);">Bonk Show</a></li>
+        <li><a href="../../../bonk-music/">Bonk Music</a></li>
+        <li><a href="../../../bonk-play/">Bonk Play</a></li>
+        <li><a href="../../../bonk-expo/">Bonk Expo</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger">&#9776;</div>
+  </header>
+
+  <!-- Hero da Série -->
+  <section class="serie-hero" style="background-image: url('../../../images/thumbs/inferno_thumb.jpg');">
+    <div class="serie-hero-content">
+      <div class="serie-meta">
+        <span class="age-badge">16+</span>
+        <span class="status-in-production">Em Produção</span>
+        <span>Animação • Suspense • Mistério</span>
+        <span>• Episódio Piloto</span>
+      </div>
+      <h1>Hazbin Stories: Alastor</h1>
+      <p class="serie-sinopse">
+        Na Nova Orleans dos anos 20, acompanhe o jovem prodígio Augustin, que encanta multidões com sua voz, e que fará de tudo para se tornar uma estrela do rádio.
+      </p>
+      <div class="serie-actions">
+        <button type="button" class="btn-primary btn-disabled" disabled aria-disabled="true">
+          &#9654; Assistir no YouTube
+        </button>
+        <button type="button" class="btn-secondary" data-trailer="dfQMw7jzWmQ">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2.5"></rect>
+            <line x1="6" y1="8" x2="6" y2="8.01"></line>
+            <line x1="6" y1="12" x2="6" y2="12.01"></line>
+            <line x1="6" y1="16" x2="6" y2="16.01"></line>
+            <line x1="18" y1="8" x2="18" y2="8.01"></line>
+            <line x1="18" y1="12" x2="18" y2="12.01"></line>
+            <line x1="18" y1="16" x2="18" y2="16.01"></line>
+            <polygon points="10 8.5 15.5 12 10 15.5 10 8.5" fill="currentColor" stroke="none"></polygon>
+          </svg>
+          Ver Trailer
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lista de Episódios -->
+  <section class="serie-section">
+    <h2>Episódios</h2>
+    <div class="episodes-list">
+      <div class="episode-row" style="cursor: default; opacity: 0.75;">
+        <div class="episode-thumb">
+          <img src="../../../images/thumbs/inferno_thumb_ep_piloto.jpg" alt="Episódio Piloto em produção" loading="lazy">
+          <span class="duration">Em breve</span>
+        </div>
+        <div class="episode-info">
+          <span class="ep-number">EPISÓDIO PILOTO • EM PRODUÇÃO</span>
+          <h3>Episódio Piloto</h3>
+          <p>Episódio Piloto em 2027.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Elenco de Vozes (carregado via cast.json) -->
+  <section class="serie-section" id="cast-section" data-cast-src="cast.json">
+    <div class="cast-header">
+      <h2>Elenco de Vozes</h2>
+      <div class="lang-tabs" role="tablist" aria-label="Idioma da dublagem"></div>
+    </div>
+    <div class="cast-grid"></div>
+  </section>
+
+  <!-- Equipa de Produção -->
+  <section class="serie-section">
+    <h2>Produção</h2>
+    <div class="credits-grid">
+      <div class="credit-group">
+        <h4>Direção &amp; Roteiro</h4>
+        <p><strong>Direção:</strong> 
+            <a href="https://www.youtube.com/@BonkShow" target="_blank" rel="noopener noreferrer">Sr Dio</a>
+        </p>
+        <p><strong>Roteiro:</strong> 
+            <a href="https://www.youtube.com/@BonkShow" target="_blank" rel="noopener noreferrer">Sr Dio</a>,
+            <a href="https://www.instagram.com/ojoaopessanha/" target="_blank" rel="noopener noreferrer">João Pessanha</a>
+        </p>
+      </div>
+
+      <div class="credit-group">
+        <h4>Arte &amp; Animação</h4>
+        <p><strong>Arte / Animação:</strong> [PLACEHOLDER]</p>
+      </div>
+
+      <div class="credit-group">
+        <h4>Áudio &amp; Edição</h4>
+        <p><strong>Edição:</strong> [PLACEHOLDER]</p>
+        <p><strong>Trilha Sonora / Áudio:</strong> [PLACEHOLDER]</p>
+      </div>
+
+      <div class="credit-group" id="dub-production-card" hidden></div>
+    </div>
+
+    <!-- Aviso Legal -->
+    <div class="serie-disclaimer">
+      <p>
+        <strong>Aviso:</strong> Esta série é uma produção independente da Bonk Studios inspirada no universo de <em>"Hazbin Hotel"</em> e não é endossada, patrocinada ou autorizada pela criadora Vivienne Medrano (Vivziepop), pela SpindleHorse Toons ou pela A24.
+      </p>
+      <a href="https://www.primevideo.com/detail/0HZWTBZYQQXYW48YBANMDM2MZE" target="_blank" rel="noopener noreferrer">
+        Assistir Hazbin Hotel no Prime Video &#8599;
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Bonk Studios. Todos os direitos reservados.</p>
+  </footer>
+  <script src="../../../js/index.js"></script>
+</body>
+</html>

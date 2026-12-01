@@ -1,0 +1,40 @@
+{
+  "idiomas": {
+    "pt": {
+      "label": "PT",
+      "elenco": [
+        {
+          "nome": "Jeff Melo",
+          "personagem": "Alastor / Augustin",
+          "avatar": "../../../images/cast/jeff_melo.jpg",
+          "link": "https://www.instagram.com/jeffdmelo/"
+        },
+        {
+          "nome": "Bianca Oliveira",
+          "personagem": "Mimzy / Mary",
+          "avatar": "../../../images/cast/bianca_oliveira.jpg",
+          "link": "https://www.instagram.com/biancasoliveira/"
+        },
+        {
+          "nome": "nikmouu",
+          "personagem": "Marie Laveau",
+          "avatar": "../../../images/cast/nikmouu.jpg",
+          "link": "https://www.instagram.com/nikmouu/"
+        },
+        {
+          "nome": "André Teixeira",
+          "personagem": "Robert Sinclair",
+          "avatar": "../../../images/cast/andre_teixeira.jpg",
+          "link": "https://www.instagram.com/__andre_teixeira/"
+        },
+        {
+          "nome": "Manuela Leite",
+          "personagem": "Charlie Morningstar (Teaser)",
+          "avatar": "../../../images/cast/manuela_leite.jpg",
+          "link": "https://www.instagram.com/manup_leite/"
+        }
+      ],
+      "producao": []
+    }
+  }
+}

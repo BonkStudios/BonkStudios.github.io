@@ -1,0 +1,118 @@
+{
+  "idiomas": {
+    "pt": {
+      "label": "PT",
+      "elenco": [
+        {
+          "nome": "Thomas Sales",
+          "personagem": "Belzebu",
+          "avatar": "../../../images/cast/thomas_sales.jpg",
+          "link": "https://www.instagram.com/thomas.p.sales/"
+        },
+        {
+          "nome": "VIRALQUEST VQ",
+          "personagem": "Narrador",
+          "avatar": "../../../images/cast/viralquestvq.jpg",
+          "link": "https://www.youtube.com/@VIRALQUESTVQ"
+        },
+        {
+          "nome": "Yasmim Reis",
+          "personagem": "Lilith",
+          "avatar": "../../../images/cast/yasmim_reis.jpg",
+          "link": "https://www.youtube.com/@Mii_Reis"
+        },
+        {
+          "nome": "Pietro Durães",
+          "personagem": "Lúcifer",
+          "avatar": "../../../images/cast/pixelpietro.jpg",
+          "link": "https://www.youtube.com/@PixelPietro"
+        },
+        {
+          "nome": "Lippe Freitas",
+          "personagem": "Samel",
+          "avatar": "../../../images/cast/lippe_freitas.jpg",
+          "link": "https://www.instagram.com/lippe.freitasdub/"
+        },
+        {
+          "nome": "Akira",
+          "personagem": "Azazel",
+          "avatar": "../../../images/cast/akirazg.jpg",
+          "link": "https://www.youtube.com/@akirazg"
+        },
+        {
+          "nome": "Kiyo",
+          "personagem": "Satanás",
+          "avatar": "../../../images/cast/kiyo.jpg",
+          "link": "https://www.instagram.com/canalkiyotaka/"
+        },
+        {
+          "nome": "Tiw Cozmo",
+          "personagem": "Homem Preocupado 1",
+          "avatar": "../../../images/cast/tiwcozmo.jpg",
+          "link": "https://www.youtube.com/@TiwCozmo"
+        },
+        {
+          "nome": "Máquina de Dublagens",
+          "personagem": "Homem Preocupado 2",
+          "avatar": "../../../images/cast/maquinadedublagens.jpg",
+          "link": "https://www.youtube.com/@maquinadedublagens"
+        },
+        {
+          "nome": "oAlê",
+          "personagem": "Anjo Preocupado",
+          "avatar": "../../../images/cast/oale.jpg",
+          "link": "https://www.youtube.com/@oAleMusic"
+        },
+        {
+          "nome": "Hiro",
+          "personagem": "Homem com Medo",
+          "avatar": "../../../images/cast/hiro.jpg",
+          "link": "https://www.youtube.com/@OtaldoHiro"
+        },
+        {
+          "nome": "Vicgamer 22",
+          "personagem": "Homem Amedrontado",
+          "avatar": "../../../images/cast/vicgamer_22.jpg",
+          "link": "https://www.youtube.com/@vicgamer_22"
+        },
+        {
+          "nome": "Sr.Noir",
+          "personagem": "Homem Aterrorizado",
+          "avatar": "../../../images/cast/sr_noir.jpg",
+          "link": "https://www.youtube.com/@Sr_Noir"
+        },
+        {
+          "nome": "Operação Dubs",
+          "personagem": "Senhor Preocupado",
+          "avatar": "../../../images/cast/operacao_dubs.jpg",
+          "link": "https://www.youtube.com/@Operaçãodubs"
+        },
+        {
+          "nome": "Rapha Rocha",
+          "personagem": "Mulher com Medo",
+          "avatar": "../../../images/cast/rapha_rocha.jpg",
+          "link": "https://www.instagram.com/rocharaphaele/"
+        },
+        {
+          "nome": "2.Zé",
+          "personagem": "Guardião do Pomar",
+          "avatar": "../../../images/cast/2pontoze.jpg",
+          "link": "https://www.youtube.com/@2pontoze"
+        },
+        {
+          "nome": "Papyrus da Batata",
+          "personagem": "Anjo Elegante",
+          "avatar": "../../../images/cast/papyrusdabatata.jpg",
+          "link": "https://www.youtube.com/@PapyrusDaBatata"
+        },
+        {
+          "nome": "Sr Dio",
+          "personagem": "Jovem Espectador",
+          "avatar": "../../../images/cast/sr_dio.jpg",
+          "link": "https://www.youtube.com/@BonkShow"
+        }
+      ],
+      "producao": []
+    }
+  }
+}

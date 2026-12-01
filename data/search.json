@@ -4,7 +4,7 @@
     "titulo": "Five Nights at Freddy's: A Série",
     "subtitulo": "Bonk Show • 16+ • Animação • Terror • Mistério • 6 Episódios (Em Produção)",
     "tags": "fnaf Após tragédias devastadoras despedaçarem a família Afton, Michael, o filho sobrevivente, embarca na missão de deter os planos malignos de seu pai, William Afton — uma encarnação do mal que, de alguma forma, sempre volta. Uma jornada arrepiante onde a linha entre o passado e o presente se desvanece e os horrores da Freddy Fazbear's Pizza ganham vida.",
-    "thumb": "images/thumbs/fnaf_thumb.png",
+    "thumb": "images/thumbs/fnaf_thumb.jpg",
     "url": "bonk-show/series/fnaf/index.html"
   },
   {
@@ -12,8 +12,16 @@
     "titulo": "The Coffin of Andy and Leyley: A Série",
     "subtitulo": "Bonk Show • 16+ • Animação • Suspense • 6 Episódios (Em Produção)",
     "tags": "tcoaal A história acompanha Andy, um jovem assombrado por um passado sombrio, e Leyley, a sua irmã profundamente obcecada por ele. Unidos pelo sangue e por segredos perturbadores, os dois embarcam numa jornada macabra que expõe os limites da sanidade, da codependência e da culpa.",
-    "thumb": "images/banners/placeholder_tcoaal_banner.png",
+    "thumb": "images/thumbs/tcoaal_thumb.jpg",
     "url": "bonk-show/series/tcoaal/index.html"
+  },
+  {
+    "tipo": "serie",
+    "titulo": "Anátema",
+    "subtitulo": "Bonk Show • 16+ • Animação • Ação • Drama • 1 Episódio (Cancelada)",
+    "tags": "anatema record of ragnarok shuumatsu no valkyrie belzebu nikola tesla No oitavo round do Ragnarok, Belzebu — o deus solitário que carrega dentro de si um mal imensurável — enfrenta Nikola Tesla, o génio visionário que transforma a ciência em arma para desafiar um deus. Movido pela dor da perda e pela fúria, Belzebu luta para vingar um amigo caído: conseguirá a luz do conhecimento humano resistir à escuridão?",
+    "thumb": "images/thumbs/anatema_thumb.jpg",
+    "url": "bonk-show/series/anatema/index.html"
   },
   {
     "tipo": "trailer",

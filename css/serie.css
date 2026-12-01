@@ -71,6 +71,30 @@
   gap: 12px;
 }
 
+.status-canceled {
+  background: rgba(230, 57, 70, 0.18);
+  color: #ff6b78;
+  border: 1px solid rgba(230, 57, 70, 0.45);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.status-in-production {
+  background: rgba(0, 200, 83, 0.18);
+  color: #00c853;
+  border: 1px solid rgba(0, 200, 83, 0.45);
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
 .btn-primary, .btn-secondary {
   display: inline-flex;
   align-items: center;
@@ -88,6 +112,14 @@
 .btn-primary {
   background: var(--serie-accent);
   color: #111;
+}
+
+.btn-primary:disabled,
+.btn-disabled {
+  opacity: 0.45;
+  filter: grayscale(60%);
+  cursor: not-allowed;
+  pointer-events: none; /* bloqueia hover, transformações e cliques */
 }
 
 .btn-secondary {
