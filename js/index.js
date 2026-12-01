@@ -701,7 +701,7 @@ carregarElenco();
 
     <div class="footer-bottom">
       <p>&copy; 2026 Bonk Studios. Todos os direitos reservados.</p>
-      <p>Produções independentes feitas por fãs e criadores.</p>
+      <p>Produções independentes feitas de fãs para fãs.</p>
     </div>
   `;
 })();
