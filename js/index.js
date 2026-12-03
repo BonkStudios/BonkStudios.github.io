@@ -133,15 +133,11 @@ async function carregarCarrosselHome(containerId, jsonPath, { limite = 12, orden
       episodio: 'Episódio',
       trailer: 'Teaser / Trailer',
       live: 'Live',
-      especial: 'Extras'
-    };
-
-    const nomesUniversos = {
-      fnaf: 'FNAF',
-      hazbin: 'Hazbin Hotel',
-      tcoaal: 'TCOAAL',
-      anatema: 'Anátema',
-      outros: 'Bonk Music'
+      especial: 'Extras',
+      musica: 'Single',
+      ost: 'Trilha Sonora',
+      gameplay: 'Gameplay',
+      react: 'React / Comentário',
     };
 
     container.innerHTML = '';
@@ -175,7 +171,7 @@ async function carregarCarrosselHome(containerId, jsonPath, { limite = 12, orden
         nomeBadge = 'Álbum';
         classeBadge = 'cat-music';
       } else if (tipoCanal === 'music') {
-        nomeBadge = nomesUniversos[item.universo] || 'Bonk Music';
+        nomeBadge = nomesCategorias[item.categoria] || 'Bonk Music';
         classeBadge = 'cat-music';
       } else if (tipoCanal === 'play') {
         nomeBadge = item.tipo || 'Gameplay';
@@ -500,8 +496,7 @@ carregarElenco();
         <button type="button" class="search-filter-btn" data-filter="especial">Extras</button>
         <button type="button" class="search-filter-btn" data-filter="musica">Músicas</button>
         <button type="button" class="search-filter-btn" data-filter="album">Álbuns</button>
-        <button type="button" class="search-filter-btn" data-filter="gameplay">Gameplays</button>
-        <button type="button" class="search-filter-btn" data-filter="react">Reacts</button>
+        <button type="button" class="search-filter-btn" data-filter="bonkplay">Bonk Play</button>
         <button type="button" class="search-filter-btn" data-filter="membros">Membros</button>
         <button type="button" class="search-filter-btn" data-filter="elenco">Elenco</button>
       </div>
@@ -524,8 +519,7 @@ carregarElenco();
     especial: 'Extra',
     musica: 'Música',
     album: 'Álbum',
-    gameplay: 'Gameplay',
-    react: 'React / Comentário',
+    bonkplay: 'Bonk Play',
     elenco: 'Elenco'
   };
 

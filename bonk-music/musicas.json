@@ -14,6 +14,7 @@
     {
       "titulo": "Angel Dust - Correntes da Luxúria",
       "artistas": "Bonk Music, Hiann Carlos, StellZ, Curioso Animations",
+      "categoria": "musica",
       "universo": "hazbin",
       "data": "2026-11-27",
       "duracao": "3:34",
@@ -24,6 +25,7 @@
     {
       "titulo": "William Afton - O Monstro no Espelho",
       "artistas": "Bonk Music, Curioso Animations, Fretron, BLK",
+      "categoria": "musica",
       "universo": "fnaf",
       "data": "2026-07-17",
       "duracao": "3:35",
@@ -33,7 +35,8 @@
     },
     {
       "titulo": "THE COFFIN OF ANDY AND LEYLEY: A SÉRIE (Abertura Oficial) | Twisted Clowns REMIX",
-      "artistas": "Música: ZG • Direção: Sr Dio • Edição: Kachiluna & Sr Dio • Ilustração: Samis",
+      "artistas": "Bonk Music, ZG",
+      "categoria": "ost",
       "universo": "tcoaal",
       "data": "2025-04-24",
       "duracao": "1:43",
@@ -44,6 +47,7 @@
     {
       "titulo": "Andrew Graves - Alone in the Dark",
       "artistas": "Bonk Music, Felícia Rock, Redd, Raphyx, Curioso Animations",
+      "categoria": "musica",
       "universo": "tcoaal",
       "data": "2025-02-20",
       "duracao": "4:03",
@@ -54,6 +58,7 @@
     {
       "titulo": "Alastor - Querida Nostalgia",
       "artistas": "Bonk Music, Curioso Animations, Papyrus da Batata, Neko",
+      "categoria": "musica",
       "universo": "hazbin",
       "data": "2024-07-31",
       "duracao": "4:14",
@@ -64,6 +69,7 @@
     {
       "titulo": "Belzebu & Lilith - Réquiem dos Amantes",
       "artistas": "Bonk Music, Mii Reis, Novatroop, Curioso Animations",
+      "categoria": "musica",
       "universo": "anatema",
       "data": "2024-05-17",
       "duracao": "5:24",
@@ -74,6 +80,7 @@
     {
       "titulo": "Michael Afton - Meus Demônios",
       "artistas": "Bonk Music, Iron Master, M4rkim, Luna Rapper, TakaB",
+      "categoria": "musica",
       "universo": "fnaf",
       "data": "2024-03-17",
       "duracao": "4:13",
@@ -84,6 +91,7 @@
     {
       "titulo": "William Afton Suite",
       "artistas": "Bonk Music, Ashen",
+      "categoria": "ost",
       "universo": "fnaf",
       "data": "2024-02-25",
       "duracao": "6:04",
@@ -94,6 +102,7 @@
     {
       "titulo": "Elizabeth & Baby - Memória Perdida",
       "artistas": "Bonk Music, Akirariel, nikmouu, Curioso Animations",
+      "categoria": "musica",
       "universo": "fnaf",
       "data": "2023-01-29",
       "duracao": "4:23",
@@ -104,6 +113,7 @@
     {
       "titulo": "William Afton - Monstro no Espelho",
       "artistas": "Bonk Music, Fretron, TakaB, Curioso Animations",
+      "categoria": "musica",
       "universo": "fnaf",
       "data": "2022-10-30",
       "duracao": "3:11",
