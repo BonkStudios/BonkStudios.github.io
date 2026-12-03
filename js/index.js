@@ -89,26 +89,41 @@ document.querySelectorAll('.thumb-carousel').forEach(carousel => {
 
 function formatarData(dataISO) {
   if (!dataISO) return '';
-  const [ano, mes, dia] = dataISO.split('-');
-  return `${dia}/${mes}/${ano}`;
+  const partes = dataISO.split('-');
+  if (partes.length === 3) {
+    const [ano, mes, dia] = partes;
+    return `${dia}/${mes}/${ano}`;
+  }
+  return partes[0]; // Caso tenha apenas o ano (ex: "2026")
 }
 
-// Carregar carrosséis da Home a partir dos videos.json de cada canal
-async function carregarCarrosselHome(containerId, jsonPath, limite = 12) {
+// Carregar carrosséis da Home a partir dos JSONs de cada canal
+async function carregarCarrosselHome(containerId, jsonPath, { limite = 12, ordenarPorData = true, tipoCanal = 'show' } = {}) {
   const container = document.getElementById(containerId);
   if (!container) return;
 
   try {
     const response = await fetch(jsonPath, { cache: 'no-store' });
-    if (!response.ok) return; // Se o JSON ainda não existir, mantém o HTML atual
+    if (!response.ok) return;
 
-    const videos = await response.json();
+    const dados = await response.json();
+    let lista = [];
 
-    // Ordena do mais recente para o mais antigo (vídeos sem data vão para o fim)
-    videos.sort((a, b) => new Date(b.data || 0) - new Date(a.data || 0));
+    if (Array.isArray(dados)) {
+      lista = [...dados];
+    } else {
+      const albuns = (dados.albuns || []).map(a => ({ ...a, _ehAlbum: true }));
+      const faixas = dados.faixas || [];
+      lista = [...albuns, ...faixas];
+    }
 
-    // Filtra apenas vídeos 16:9 (exclui Shorts) e limita a quantidade
-    const lancamentos = videos
+    if (ordenarPorData) {
+      // Ordena do mais recente para o mais antigo (funciona com "YYYY-MM-DD" e "YYYY")
+      lista.sort((a, b) => (b.data || '').localeCompare(a.data || ''));
+    }
+
+    // Filtra Shorts e Lives (no Bonk Show) e limita a quantidade
+    const lancamentos = lista
       .filter(v => !['short', 'live'].includes(v.categoria))
       .slice(0, limite);
 
@@ -121,27 +136,65 @@ async function carregarCarrosselHome(containerId, jsonPath, limite = 12) {
       especial: 'Extras'
     };
 
+    const nomesUniversos = {
+      fnaf: 'FNAF',
+      hazbin: 'Hazbin Hotel',
+      tcoaal: 'TCOAAL',
+      anatema: 'Anátema',
+      outros: 'Bonk Music'
+    };
+
     container.innerHTML = '';
 
-    lancamentos.forEach(video => {
-      const thumbUrl = video.thumb || `https://img.youtube.com/vi/${video.id}/maxresdefault.jpg`;
-      // Verifica se o vídeo saiu nos últimos 30 dias
-      const ehRecente = video.data && (Date.now() - new Date(video.data)) / (1000 * 60 * 60 * 24) <= 30;
+    lancamentos.forEach(item => {
+      const videoId = item.id || item.youtube_id;
+      const urlDestino = item.youtube_url || (videoId ? `https://www.youtube.com/watch?v=${videoId}` : item.spotify_url);
+      if (!urlDestino) return;
+
+      const thumbUrl = item.thumb || item.capa || (videoId
+        ? `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`
+        : 'images/thumbs/bonk_sharecard_thumb.jpg');
+      const fallbackThumb = videoId
+        ? `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`
+        : 'images/thumbs/bonk_sharecard_thumb.jpg';
+
+      const ehRecente = item.data && item.data.length === 10 &&
+        (Date.now() - new Date(item.data)) / (1000 * 60 * 60 * 24) <= 30;
 
       let badgeTopo = '';
-      if (video.membros) {
+      if (item.membros) {
         badgeTopo = '<span class="badge-membros">★ Membros</span>';
-      } else if (video.novo || ehRecente) {
+      } else if (item.novo || ehRecente) {
         badgeTopo = '<span class="badge-novo">★ Novo</span>';
       }
-      const nomeCat = nomesCategorias[video.categoria];
-      const badgeCategoria = nomeCat
-        ? `<span class="badge-categoria cat-${video.categoria}">${nomeCat}</span>`
+
+      // Etiqueta de categoria adaptada a cada canal
+      let nomeBadge = '';
+      let classeBadge = '';
+      if (item._ehAlbum) {
+        nomeBadge = 'Álbum';
+        classeBadge = 'cat-music';
+      } else if (tipoCanal === 'music') {
+        nomeBadge = nomesUniversos[item.universo] || 'Bonk Music';
+        classeBadge = 'cat-music';
+      } else if (tipoCanal === 'play') {
+        nomeBadge = item.tipo || 'Gameplay';
+        classeBadge = 'cat-play';
+      } else if (nomesCategorias[item.categoria]) {
+        nomeBadge = nomesCategorias[item.categoria];
+        classeBadge = `cat-${item.categoria}`;
+      }
+
+      const badgeCategoria = nomeBadge
+        ? `<span class="badge-categoria ${classeBadge}">${nomeBadge}</span>`
         : '';
-      const dataHtml = video.data ? `<span class="thumb-date">${formatarData(video.data)}</span>` : '';
+
+      const descricao = item.descricao || item.artistas || item.subtitulo || '';
+      const rodapeInfo = [formatarData(item.data), item.duracao].filter(Boolean).join(' • ');
+      const dataHtml = rodapeInfo ? `<span class="thumb-date">${rodapeInfo}</span>` : '';
 
       const card = document.createElement('a');
-      card.href = `https://www.youtube.com/watch?v=${video.id}`;
+      card.href = urlDestino;
       card.target = '_blank';
       card.rel = 'noopener noreferrer';
       card.className = 'thumb';
@@ -149,11 +202,11 @@ async function carregarCarrosselHome(containerId, jsonPath, limite = 12) {
       card.innerHTML = `
         ${badgeTopo}
         ${badgeCategoria}
-        <img src="${thumbUrl}" alt="${video.titulo}" loading="lazy"
-          onerror="this.onerror=null; this.src='https://img.youtube.com/vi/${video.id}/hqdefault.jpg';" />
+        <img src="${thumbUrl}" alt="${item.titulo}" loading="lazy"
+          onerror="this.onerror=null; this.src='${fallbackThumb}';" />
         <div class="thumb-overlay">
-          <h3>${video.titulo}</h3>
-          <p>${video.descricao}</p>
+          <h3>${item.titulo}</h3>
+          <p>${descricao}</p>
           ${dataHtml}
         </div>
       `;
@@ -161,14 +214,14 @@ async function carregarCarrosselHome(containerId, jsonPath, limite = 12) {
       container.appendChild(card);
     });
   } catch (erro) {
-    console.warn(`Ainda sem JSON em ${jsonPath}, a manter conteúdo estático.`);
+    console.warn(`Erro ao carregar carrossel de ${jsonPath}:`, erro);
   }
 }
 
 // Ativar na Home
-carregarCarrosselHome('home-bonk-show', 'bonk-show/videos.json');
-carregarCarrosselHome('home-bonk-music', 'bonk-music/videos.json');
-carregarCarrosselHome('home-bonk-play', 'bonk-play/videos.json');
+carregarCarrosselHome('home-bonk-show', 'bonk-show/videos.json', { tipoCanal: 'show' });
+carregarCarrosselHome('home-bonk-music', 'bonk-music/musicas.json', { tipoCanal: 'music', ordenarPorData: true });
+carregarCarrosselHome('home-bonk-play', 'bonk-play/videos.json', { tipoCanal: 'play', ordenarPorData: true });
 
 // Modal de Trailer nas páginas de Séries (suporta 1 ou vários trailers)
 const trailerBtns = document.querySelectorAll('[data-trailer], [data-trailers]');

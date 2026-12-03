@@ -30,6 +30,20 @@ document.addEventListener('DOMContentLoaded', () => {
     return video.thumb || `https://img.youtube.com/vi/${video.youtube_id}/maxresdefault.jpg`;
   }
 
+  function formatarData(dataStr) {
+    if (!dataStr) return '';
+    const partes = dataStr.split('-');
+    if (partes.length === 3) {
+      const dataObj = new Date(Number(partes[0]), Number(partes[1]) - 1, Number(partes[2]));
+      return dataObj.toLocaleDateString('pt-BR', {
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric'
+      });
+    }
+    return partes[0];
+  }
+
   function selecionarVideo(index, animar = true) {
     const video = listaVideos[index];
     if (!video) return;
@@ -45,7 +59,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const aplicar = () => {
       backdrop.style.backgroundImage = `url('${thumbUrl}')`;
-      stageMeta.textContent = [video.tipo || 'Gameplay', video.duracao].filter(Boolean).join(' • ');
+      stageMeta.textContent = [
+        video.tipo || 'Gameplay',
+        video.duracao,
+        formatarData(video.data)
+      ].filter(Boolean).join(' • ');
       stageTitle.textContent = video.titulo;
       stageDesc.textContent = video.descricao || 'Assiste ao vídeo completo no canal oficial Bonk Play.';
       stageWatchBtn.href = ytUrl;

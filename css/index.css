@@ -598,6 +598,8 @@ body {
 .cat-trailer  { border-left-color: #3498db; }
 .cat-live     { border-left-color: #ff4757; }
 .cat-especial { border-left-color: #ffb421; }
+.cat-music    { border-left-color: #d9383e; }
+.cat-play     { border-left-color: #3B9EFF; }
 
 .thumb img {
   width: 100%;
