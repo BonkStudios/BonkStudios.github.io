@@ -498,6 +498,10 @@ carregarElenco();
         <button type="button" class="search-filter-btn" data-filter="short">Shorts</button>
         <button type="button" class="search-filter-btn" data-filter="live">Lives</button>
         <button type="button" class="search-filter-btn" data-filter="especial">Extras</button>
+        <button type="button" class="search-filter-btn" data-filter="musica">Músicas</button>
+        <button type="button" class="search-filter-btn" data-filter="album">Álbuns</button>
+        <button type="button" class="search-filter-btn" data-filter="gameplay">Gameplays</button>
+        <button type="button" class="search-filter-btn" data-filter="react">Reacts</button>
         <button type="button" class="search-filter-btn" data-filter="membros">Membros</button>
         <button type="button" class="search-filter-btn" data-filter="elenco">Elenco</button>
       </div>
@@ -518,6 +522,10 @@ carregarElenco();
     short: 'Short',
     live: 'Live',
     especial: 'Extra',
+    musica: 'Música',
+    album: 'Álbum',
+    gameplay: 'Gameplay',
+    react: 'React / Comentário',
     elenco: 'Elenco'
   };
 
