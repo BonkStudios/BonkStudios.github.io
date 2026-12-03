@@ -1,0 +1,115 @@
+{
+  "albuns": [
+    {
+      "titulo": "A OBRA PRIMA (TRILHA SONORA)",
+      "subtitulo": "EP • 5 músicas",
+      "duracao": "12 min 13 s",
+      "data": "2023-11-29",
+      "capa": "https://img.youtube.com/vi/wBr-kWJ3K7A/maxresdefault.jpg",
+      "youtube_url": "https://youtube.com/playlist?list=OLAK5uy_mAKHlpYjbsYcDtmMGXaVJvEuVT8-BEjm8",
+      "spotify_url": "https://open.spotify.com/album/1eEHeE6LPbYyPii7n5ebjM"
+    }
+  ],
+  "faixas": [
+    {
+      "titulo": "Angel Dust - Correntes da Luxúria",
+      "artistas": "Bonk Music, Hiann Carlos, StellZ, Curioso Animations",
+      "universo": "hazbin",
+      "data": "2026-11-27",
+      "duracao": "3:34",
+      "youtube_id": "4O1of_Gmm64",
+      "spotify_url": "https://open.spotify.com/track/5uI98L2JT1lyc1kTJVtT0P",
+      "thumb": "https://img.youtube.com/vi/4O1of_Gmm64/maxresdefault.jpg"
+    },
+    {
+      "titulo": "William Afton - O Monstro no Espelho",
+      "artistas": "Bonk Music, Curioso Animations, Fretron, BLK",
+      "universo": "fnaf",
+      "data": "2026",
+      "duracao": "3:35",
+      "youtube_id": "sbAXK2j8Sm4",
+      "spotify_url": "https://open.spotify.com/track/6aWzOAUfM1EeqX07eApQFZ",
+      "thumb": "https://img.youtube.com/vi/sbAXK2j8Sm4/maxresdefault.jpg"
+    },
+    {
+      "titulo": "THE COFFIN OF ANDY AND LEYLEY: A SÉRIE (Abertura Oficial) | Twisted Clowns REMIX",
+      "artistas": "Música: ZG • Direção: Sr Dio • Edição: Kachiluna & Sr Dio • Ilustração: Samis",
+      "universo": "tcoaal",
+      "data": "2025",
+      "duracao": "1:43",
+      "youtube_id": "JywZN-5RARY",
+      "spotify_url": "",
+      "thumb": "https://img.youtube.com/vi/JywZN-5RARY/maxresdefault.jpg"
+    },
+    {
+      "titulo": "Andrew Graves - Alone in the Dark",
+      "artistas": "Bonk Music, Felícia Rock, Redd, Raphyx, Curioso Animations",
+      "universo": "tcoaal",
+      "data": "2025",
+      "duracao": "4:03",
+      "youtube_id": "5LG1Rqo2lm8",
+      "spotify_url": "https://open.spotify.com/track/2GP3MdUKGuvPaLTI3tvcKu",
+      "thumb": "https://img.youtube.com/vi/5LG1Rqo2lm8/maxresdefault.jpg"
+    },
+    {
+      "titulo": "Alastor - Querida Nostalgia",
+      "artistas": "Bonk Music, Curioso Animations, Papyrus da Batata, Neko",
+      "universo": "hazbin",
+      "data": "2024",
+      "duracao": "4:14",
+      "youtube_id": "L3krJt39yjg",
+      "spotify_url": "https://open.spotify.com/track/2IoaQG84ZQQBLkqa9Mk2Ts",
+      "thumb": "https://img.youtube.com/vi/L3krJt39yjg/maxresdefault.jpg"
+    },
+    {
+      "titulo": "Belzebu & Lilith - Réquiem dos Amantes",
+      "artistas": "Bonk Music, Mii Reis, Novatroop, Curioso Animations",
+      "universo": "anatema",
+      "data": "2024-05-17",
+      "duracao": "5:24",
+      "youtube_id": "gU0LWww7cJo",
+      "spotify_url": "https://open.spotify.com/track/7KfwbsbO7tx5cObFkV8Cih",
+      "thumb": "https://img.youtube.com/vi/gU0LWww7cJo/maxresdefault.jpg"
+    },
+    {
+      "titulo": "Michael Afton - Meus Demônios",
+      "artistas": "Bonk Music, Iron Master, M4rkim, Luna Rapper, TakaB",
+      "universo": "fnaf",
+      "data": "2024",
+      "duracao": "4:13",
+      "youtube_id": "2WXAQGwop28",
+      "spotify_url": "https://open.spotify.com/track/2GTVCxiOC2LZXUQSLMs0jz",
+      "thumb": "https://img.youtube.com/vi/2WXAQGwop28/maxresdefault.jpg"
+    },
+    {
+      "titulo": "William Afton Suite",
+      "artistas": "Bonk Music, Ashen",
+      "universo": "fnaf",
+      "data": "2024",
+      "duracao": "6:04",
+      "youtube_id": "WV45za_H-wI",
+      "spotify_url": "https://open.spotify.com/track/24HLnE1Wr9qH9QixtckT6M",
+      "thumb": "https://img.youtube.com/vi/WV45za_H-wI/maxresdefault.jpg"
+    },
+    {
+      "titulo": "Elizabeth & Baby - Memória Perdida",
+      "artistas": "Bonk Music, Akirariel, nikmouu, Curioso Animations",
+      "universo": "fnaf",
+      "data": "2023",
+      "duracao": "4:23",
+      "youtube_id": "jijcbtAAWNg",
+      "spotify_url": "https://open.spotify.com/track/0o29nVnBI6ukpR4mn2KpWu",
+      "thumb": "https://img.youtube.com/vi/jijcbtAAWNg/maxresdefault.jpg"
+    },
+    {
+      "titulo": "William Afton - Monstro no Espelho",
+      "artistas": "Bonk Music, Fretron, TakaB, Curioso Animations",
+      "universo": "fnaf",
+      "data": "2022",
+      "duracao": "3:11",
+      "youtube_id": "ib4eo4yKuBw",
+      "spotify_url": "https://open.spotify.com/track/5myqbUjmPScTApElDBnkQ6",
+      "thumb": "https://img.youtube.com/vi/ib4eo4yKuBw/maxresdefault.jpg"
+    }
+  ]
+}

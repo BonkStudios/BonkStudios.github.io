@@ -1,0 +1,462 @@
+:root {
+  --show-accent: #931D21;
+  --music-accent: #931D21;
+  --music-bright: #d9383e; /* Tom mais luminoso para leitura sobre fundo escuro */
+}
+
+.logo a {
+  color: var(--music-bright);
+}
+
+.nav-links li a:hover {
+  color: var(--music-bright);
+}
+
+/* ===== Hero com Player do Spotify ===== */
+.music-hero {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 50px 40px;
+  background: radial-gradient(circle at 15% 20%, rgba(147, 29, 33, 0.28), transparent 55%),
+              linear-gradient(180deg, #141418 0%, #0d0d0d 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.music-tag {
+  display: inline-block;
+  background: var(--music-accent);
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin-bottom: 14px;
+}
+
+.music-hero-info h1 {
+  font-size: 2.8rem;
+  line-height: 1.1;
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.music-hero-info p {
+  color: #bbb;
+  font-size: 1.05rem;
+  max-width: 540px;
+  margin-bottom: 26px;
+}
+
+.music-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn-music-primary,
+.btn-music-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.98rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.btn-music-primary {
+  background: var(--music-accent);
+  color: #fff;
+}
+
+.btn-music-primary:hover {
+  background: #ad2227;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(147, 29, 33, 0.45);
+}
+
+.btn-music-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.btn-music-secondary:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: var(--music-bright);
+  transform: translateY(-2px);
+}
+
+.spotify-embed-wrap {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Cabeçalho & Controlos de Carrossel ===== */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  margin-bottom: 0;
+  padding-left: 0;
+}
+
+.carousel-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.ctrl-btn {
+  background: #1a1a1a;
+  color: #fff;
+  border: 1px solid #333;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: all 0.2s ease;
+}
+
+.ctrl-btn:hover {
+  background: var(--music-accent);
+  border-color: var(--music-accent);
+}
+
+/* ===== Prateleira de Álbuns / OSTs (1:1) ===== */
+.albums-carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 20px;
+  scrollbar-width: none;
+}
+
+.albums-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.album-card {
+  flex: 0 0 240px;
+  display: flex;
+  flex-direction: column;
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 14px;
+  color: #fff;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.album-meta {
+  font-size: 0.82rem;
+  color: #999;
+  margin-bottom: 14px;
+}
+
+.album-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--music-accent);
+  box-shadow: 0 10px 24px rgba(147, 29, 33, 0.25);
+}
+
+.album-cover {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 12px;
+  background: #1e1e24;
+}
+
+.album-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.album-card h3 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.album-card span {
+  font-size: 0.82rem;
+  color: #999;
+}
+
+/* ===== Filtros ===== */
+.catalog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 0 20px;
+  margin-bottom: 25px;
+}
+
+.filter-btn {
+  background: #1a1a1a;
+  color: #ccc;
+  border: 1px solid #333;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+  background: #333;
+  color: #fff;
+}
+
+.filter-btn.active {
+  background: var(--music-accent);
+  color: #fff;
+  border-color: var(--music-accent);
+}
+
+/* ===== Grelha de Músicas (16:9 com links YouTube + Spotify) ===== */
+.music-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 10px 20px;
+}
+
+.track-card {
+  background: #141418;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.track-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(147, 29, 33, 0.7);
+}
+
+.track-thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #1d1d22;
+}
+
+.track-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.track-card:hover .track-thumb img {
+  transform: scale(1.05);
+}
+
+.track-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.track-meta {
+  font-size: 0.76rem;
+  color: var(--music-bright);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.track-body h3 {
+  font-size: 1.05rem;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.track-body p {
+  font-size: 0.88rem;
+  color: #999;
+  margin-bottom: 16px;
+  flex: 1;
+}
+
+.track-links {
+  display: flex;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.track-link {
+  flex: 1;
+  text-align: center;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.07);
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.track-link.yt:hover {
+  background: var(--music-accent);
+}
+
+.track-link.sp:hover {
+  background: #1DB954;
+  color: #111;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+  .music-hero {
+    grid-template-columns: 1fr;
+    padding: 36px 20px;
+    gap: 28px;
+  }
+
+  .music-hero-info h1 {
+    font-size: 2.1rem;
+  }
+}
+
+/* ===== Modal do Spotify ===== */
+.music-modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  padding: 20px;
+}
+
+.music-modal.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.music-modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  background: #141418;
+  border-radius: 16px;
+  padding: 40px 20px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  transform: translateY(-20px);
+  transition: transform 0.3s ease;
+}
+
+.music-modal.open .music-modal-content {
+  transform: translateY(0);
+}
+
+.music-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+  line-height: 1;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.music-modal-close:hover {
+  opacity: 1;
+  color: var(--music-bright);
+}
+
+/* ===== Duração na Thumb ===== */
+.track-duration {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0, 0, 0, 0.82);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.03em;
+  pointer-events: none;
+}
+
+/* ===== Tooltip de Data Completa (estilo Spotify) ===== */
+.release-year {
+  position: relative;
+  display: inline-block;
+}
+
+.release-year[data-tooltip] {
+  cursor: help;
+  text-decoration: underline dotted rgba(255, 255, 255, 0.35);
+  text-underline-offset: 3px;
+}
+
+.release-year[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  background: #282828;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: nowrap;
+  padding: 5px 10px;
+  border-radius: 6px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s ease;
+  z-index: 20;
+}
+
+.release-year[data-tooltip]:hover::after {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+}
